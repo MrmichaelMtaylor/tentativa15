@@ -1,0 +1,3765 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>SYNTH//HUB — Meus Links</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%230284c7'/%3E%3Cstop offset='55%25' stop-color='%2322d3ee'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3CradialGradient id='ocean' cx='38%25' cy='32%25' r='65%25'%3E%3Cstop offset='0%25' stop-color='%237dd3fc'/%3E%3Cstop offset='55%25' stop-color='%230284c7'/%3E%3Cstop offset='100%25' stop-color='%230c4a6e'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23sky)'/%3E%3Ccircle cx='32' cy='32' r='19' fill='url(%23ocean)' stroke='%23e0f2fe' stroke-width='1.5'/%3E%3Cpath d='M25 18c4 1 6 5 4 9-1 3 3 5 5 8 2 3-1 9-4 13-2 2-4-2-4-6-1-4-5-6-5-10 0-4 2-11 4-14z' fill='%2322c55e' opacity='0.9'/%3E%3Cpath d='M36 22c3 1 5 4 3 7-2 2-5 1-6-1-1-3 1-6 3-6z' fill='%234ade80' opacity='0.85'/%3E%3Cellipse cx='32' cy='33' rx='27' ry='7' transform='rotate(-22 32 33)' fill='none' stroke='%23ffffff' stroke-width='2' opacity='0.75'/%3E%3Ccircle cx='50' cy='15' r='4.5' fill='%23e0f2fe' fill-opacity='0.55' stroke='%23ffffff' stroke-width='1'/%3E%3Ccircle cx='14' cy='49' r='3.5' fill='%23bae6fd' fill-opacity='0.55' stroke='%23ffffff' stroke-width='1'/%3E%3Ccircle cx='21' cy='18' r='5' fill='%23ffffff' opacity='0.65'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg-deep: #070212;
+      --bg-mid: #13062b;
+      --card-bg: rgba(14, 6, 36, 0.86);
+      --card-border: rgba(255, 42, 133, 0.34);
+      --neon-pink: #ff2a85;
+      --neon-magenta: #d946ef;
+      --neon-cyan: #00f5d4;
+      --neon-gold: #ffe600;
+      --text-main: #f8f5ff;
+      --text-muted: #c2b5dc;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --theme-bg-image: none;
+      --text-accent: #ff2a85;
+      --custom-text-color: #ffffff;
+      --custom-outline-color: #090314;
+      --custom-shadow-color: #000000;
+      --custom-glow-color: #ff2a85;
+      --custom-letter-spacing: 0.03em;
+      --custom-font-family: inherit;
+      --font-main: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    /* Aviso acessível de fotossensibilidade / epilepsia */
+    .epilepsy-notice-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 193, 7, 0.16);
+      border: 1px solid rgba(255, 215, 64, 0.65);
+      color: #fff8d6;
+      font-size: 0.82rem;
+      line-height: 1.4;
+    }
+
+    .epilepsy-notice-banner.is-visible {
+      display: flex;
+    }
+
+    /* Estilo Anos 70 / Disco: pista de dança e globo espelhado */
+    body[data-theme="disco-70s"] {
+      --bg-deep: #18042c;
+      --card-bg: rgba(29, 7, 56, 0.82);
+      --card-border: rgba(255, 215, 0, 0.55);
+      --neon-pink: #ff2a85;
+      --neon-cyan: #ffd700;
+      --text-main: #fff9e6;
+      --text-muted: #f5d0fe;
+      background-image:
+        radial-gradient(circle at 50% 18%, rgba(255, 215, 0, 0.28) 0%, transparent 50%),
+        linear-gradient(180deg, #120224 0%, #3b0764 52%, #190430 100%);
+    }
+
+    .disco-floor-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      display: none;
+      overflow: hidden;
+    }
+
+    body[data-theme="disco-70s"] .disco-floor-overlay {
+      display: block;
+    }
+
+    .disco-ball-wrap {
+      position: absolute;
+      top: 16px;
+      right: 6%;
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background:
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.72) 0 6px, rgba(148, 163, 184, 0.45) 6px 12px),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.65) 0 6px, rgba(71, 85, 105, 0.45) 6px 12px);
+      background-size: 24px 24px, 24px 24px;
+      box-shadow: 0 0 28px rgba(255, 255, 255, 0.55), 0 0 54px rgba(255, 42, 133, 0.35);
+      opacity: 0.86;
+      animation: discoMirrorSpin 5s linear infinite;
+    }
+
+    @keyframes discoMirrorSpin {
+      0% {
+        background-position: 0px 0px, 0px 0px;
+      }
+      100% {
+        background-position: 48px 0px, 24px 0px;
+      }
+    }
+
+    .disco-dance-grid {
+      position: absolute;
+      left: -10%;
+      right: -10%;
+      bottom: 0;
+      height: 36vh;
+      background-image:
+        linear-gradient(to right, rgba(255, 215, 0, 0.24) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 42, 133, 0.28) 1px, transparent 1px);
+      background-size: 46px 46px;
+      transform: perspective(420px) rotateX(58deg);
+      transform-origin: bottom center;
+      opacity: 0.65;
+    }
+
+    /* Modo Daltônico (filtro de cores acessível) */
+    body.colorblind-mode {
+      filter: hue-rotate(38deg) saturate(1.18) contrast(1.06);
+    }
+
+    body.colorblind-mode .app-shell,
+    body.colorblind-mode .modal-backdrop {
+      position: relative;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100%;
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: var(--font-main);
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    /* Imagem de fundo escolhida pelo usuário para o tema ativo */
+    .theme-wallpaper-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background-image: var(--theme-bg-image);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+
+    body.has-theme-wallpaper .theme-wallpaper-layer {
+      opacity: 0.72;
+    }
+
+    body.has-video-playing .theme-wallpaper-layer {
+      opacity: 0.24;
+    }
+
+    body.has-theme-wallpaper .theme-wallpaper-layer {
+      opacity: 0.42;
+    }
+
+    body.has-video-playing .theme-wallpaper-layer {
+      opacity: 0.14;
+    }
+
+    /* Bolhas / Ambiente dos temas Frutiger & Dreamcore */
+    .theme-ambience {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+      display: none;
+    }
+
+    body[data-theme="frutiger-aero"] .theme-ambience,
+    body[data-theme="frutiger-eco"] .theme-ambience,
+    body[data-theme="frutiger-aqua"] .theme-ambience,
+    body[data-theme="dark-aero"] .theme-ambience,
+    body[data-theme="dreamcore"] .theme-ambience {
+      display: block;
+    }
+      .theme-particles-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* Plano de fundo padrão gerado automaticamente para os temas das imagens enviadas */
+    .theme-default-art-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.65;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      transition: opacity 0.35s ease;
+    }
+
+    body.has-theme-wallpaper .theme-default-art-layer {
+      opacity: 0;
+    }
+
+    body.has-video-playing .theme-default-art-layer {
+      opacity: 0.08;
+    }
+
+    /* Botão engrenagem estilo Frutiger Aero / Glossy */
+    .aero-gear-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 255, 255, 0.78);
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.14) 48%, rgba(0, 168, 255, 0.34) 52%, rgba(25, 184, 122, 0.42) 100%),
+        linear-gradient(135deg, #29b6f6 0%, #0288d1 55%, #19b87a 100%);
+      color: #ffffff;
+      box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.9),
+        0 4px 14px rgba(2, 136, 209, 0.45);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .aero-gear-btn:hover {
+      transform: rotate(35deg) scale(1.06);
+      box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.95),
+        0 6px 20px rgba(0, 229, 255, 0.65);
+    }
+
+    /* ==========================================================================
+       TEMAS VISUAIS (RETROWAVE, 6 FRUTIGER, WIN95, DREAMCORE, MATRIX)
+       ========================================================================== */
+    body:not([data-theme="retrowave"]) .retro-sun-wrap,
+    body:not([data-theme="retrowave"]) .retro-grid-wrap {
+      display: none;
+    }
+
+    body[data-theme="frutiger-aero"] {
+      --bg-deep: #0b5aa2;
+      --card-bg: rgba(255, 255, 255, 0.34);
+      --card-border: rgba(255, 255, 255, 0.72);
+      --neon-pink: #00b4d8;
+      --neon-cyan: #0077b6;
+      --text-main: #08263b;
+      --text-muted: #124568;
+      background-image:
+        radial-gradient(circle at 22% 16%, rgba(255, 255, 255, 0.75) 0%, transparent 45%),
+        radial-gradient(circle at 82% 24%, rgba(163, 247, 181, 0.65) 0%, transparent 48%),
+        linear-gradient(180deg, #56ccf2 0%, #2f80ed 46%, #19b87a 100%);
+    }
+
+    body[data-theme="frutiger-eco"] {
+      --bg-deep: #14532d;
+      --card-bg: rgba(255, 255, 255, 0.42);
+      --card-border: rgba(255, 255, 255, 0.78);
+      --neon-pink: #16a34a;
+      --neon-cyan: #ca8a04;
+      --text-main: #0d2b18;
+      --text-muted: #1f5132;
+      background-image:
+        radial-gradient(circle at 75% 14%, rgba(254, 249, 195, 0.88) 0%, transparent 46%),
+        radial-gradient(circle at 20% 80%, rgba(134, 239, 172, 0.65) 0%, transparent 50%),
+        linear-gradient(180deg, #ecfccb 0%, #86efac 48%, #22c55e 100%);
+    }
+
+    body[data-theme="frutiger-aqua"] {
+      --bg-deep: #075985;
+      --card-bg: rgba(255, 255, 255, 0.32);
+      --card-border: rgba(224, 242, 254, 0.72);
+      --neon-pink: #06b6d4;
+      --neon-cyan: #0284c7;
+      --text-main: #06283d;
+      --text-muted: #0e4d6e;
+      background-image:
+        radial-gradient(circle at 50% 8%, rgba(224, 242, 254, 0.85) 0%, transparent 48%),
+        linear-gradient(180deg, #a5f3fc 0%, #22d3ee 42%, #0284c7 82%, #075985 100%);
+    }
+
+    body[data-theme="frutiger-metro"] {
+      --bg-deep: #0f172a;
+      --card-bg: rgba(15, 23, 42, 0.9);
+      --card-border: rgba(255, 255, 255, 0.24);
+      --neon-pink: #ec4899;
+      --neon-cyan: #0ea5e9;
+      --text-main: #ffffff;
+      --text-muted: #cbd5e1;
+      --radius-lg: 4px;
+      --radius-md: 4px;
+      --radius-sm: 2px;
+      background-image:
+        linear-gradient(135deg, rgba(14, 165, 233, 0.22) 0%, transparent 55%),
+        linear-gradient(225deg, rgba(16, 185, 129, 0.22) 0%, transparent 55%),
+        linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+    }
+
+    body[data-theme="dark-aero"] {
+      --bg-deep: #020617;
+      --card-bg: rgba(10, 22, 44, 0.76);
+      --card-border: rgba(56, 189, 248, 0.45);
+      --neon-pink: #38bdf8;
+      --neon-cyan: #22d3ee;
+      --text-main: #f0f9ff;
+      --text-muted: #93c5fd;
+      background-image:
+        radial-gradient(circle at 50% 15%, rgba(14, 165, 233, 0.34) 0%, transparent 52%),
+        radial-gradient(circle at 80% 80%, rgba(16, 185, 129, 0.16) 0%, transparent 50%),
+        linear-gradient(180deg, #020617 0%, #08203e 55%, #030b1a 100%);
+    }
+
+    body[data-theme="technozen"] {
+      --bg-deep: #e2e8f0;
+      --card-bg: rgba(255, 255, 255, 0.78);
+      --card-border: rgba(148, 163, 184, 0.55);
+      --neon-pink: #0284c7;
+      --neon-cyan: #f97316;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      background-image:
+        radial-gradient(circle at 50% 20%, #ffffff 0%, transparent 65%),
+        linear-gradient(180deg, #f8fafc 0%, #e2e8f0 60%, #cbd5e1 100%);
+    }
+
+    body[data-theme="win95"] {
+      --bg-deep: #008080;
+      --card-bg: #c0c0c0;
+      --card-border: #ffffff;
+      --neon-pink: #000080;
+      --neon-cyan: #000080;
+      --text-main: #000000;
+      --text-muted: #222222;
+      --radius-lg: 0px;
+      --radius-md: 0px;
+      --radius-sm: 0px;
+      --font-main: "MS Sans Serif", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-image: none;
+      background-color: #008080;
+    }
+
+    body[data-theme="dreamcore"] {
+      --bg-deep: #3b2d5c;
+      --card-bg: rgba(255, 245, 252, 0.56);
+      --card-border: rgba(255, 255, 255, 0.82);
+      --neon-pink: #ec4899;
+      --neon-cyan: #8b5cf6;
+      --text-main: #2e1f47;
+      --text-muted: #564278;
+      background-image:
+        radial-gradient(circle at 25% 22%, rgba(254, 240, 138, 0.78) 0%, transparent 45%),
+        radial-gradient(circle at 78% 28%, rgba(251, 207, 232, 0.82) 0%, transparent 48%),
+        linear-gradient(180deg, #bae6fd 0%, #ddd6fe 52%, #fbcfe8 100%);
+    }
+
+    body[data-theme="matrix"] {
+      --bg-deep: #010a02;
+      --card-bg: rgba(2, 18, 5, 0.88);
+      --card-border: rgba(0, 255, 65, 0.45);
+      --neon-pink: #00ff41;
+      --neon-cyan: #39ff14;
+      --text-main: #7dff9b;
+      --text-muted: #22c55e;
+      --font-main: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background-image:
+        radial-gradient(circle at 50% 25%, rgba(0, 255, 65, 0.14) 0%, transparent 55%),
+        linear-gradient(180deg, #000601 0%, #011404 55%, #000501 100%);
+    }
+
+    /* Ajustes de contraste automático para temas claros */
+    body[data-theme="frutiger-aero"] .profile-card,
+    body[data-theme="frutiger-eco"] .profile-card,
+    body[data-theme="frutiger-aqua"] .profile-card,
+    body[data-theme="technozen"] .profile-card,
+    body[data-theme="dreamcore"] .profile-card,
+    body[data-theme="frutiger-aero"] .link-card,
+    body[data-theme="frutiger-eco"] .link-card,
+    body[data-theme="frutiger-aqua"] .link-card,
+    body[data-theme="technozen"] .link-card,
+    body[data-theme="dreamcore"] .link-card {
+      background: rgba(255, 255, 255, 0.52);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.85), 0 8px 24px rgba(10, 45, 75, 0.14);
+    }
+
+    body[data-theme="frutiger-aero"] .btn,
+    body[data-theme="frutiger-eco"] .btn,
+    body[data-theme="frutiger-aqua"] .btn,
+    body[data-theme="technozen"] .btn,
+    body[data-theme="dreamcore"] .btn,
+    body[data-theme="frutiger-aero"] .search-input,
+    body[data-theme="frutiger-eco"] .search-input,
+    body[data-theme="frutiger-aqua"] .search-input,
+    body[data-theme="technozen"] .search-input,
+    body[data-theme="dreamcore"] .search-input,
+    body[data-theme="frutiger-aero"] .tag-chip,
+    body[data-theme="frutiger-eco"] .tag-chip,
+    body[data-theme="frutiger-aqua"] .tag-chip,
+    body[data-theme="technozen"] .tag-chip,
+    body[data-theme="dreamcore"] .tag-chip,
+    body[data-theme="frutiger-aero"] .icon-btn,
+    body[data-theme="frutiger-eco"] .icon-btn,
+    body[data-theme="frutiger-aqua"] .icon-btn,
+    body[data-theme="technozen"] .icon-btn,
+    body[data-theme="dreamcore"] .icon-btn {
+      background: rgba(255, 255, 255, 0.66);
+      color: #0b253a;
+      border-color: rgba(255, 255, 255, 0.85);
+    }
+
+    body[data-theme="frutiger-aero"] .link-title,
+    body[data-theme="frutiger-eco"] .link-title,
+    body[data-theme="frutiger-aqua"] .link-title,
+    body[data-theme="technozen"] .link-title,
+    body[data-theme="dreamcore"] .link-title {
+      color: #092032;
+    }
+
+    body[data-theme="win95"] .profile-card,
+    body[data-theme="win95"] .link-card,
+    body[data-theme="win95"] .media-bar,
+    body[data-theme="win95"] .btn,
+    body[data-theme="win95"] .icon-btn,
+    body[data-theme="win95"] .modal-card {
+      background: #c0c0c0;
+      color: #000000;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+      box-shadow: none;
+    }
+
+    body[data-theme="win95"] .link-title {
+      color: #000080;
+    }
+
+    body[data-theme="matrix"] .link-title {
+      color: #7dff9b;
+      text-shadow: 0 0 8px rgba(0, 255, 65, 0.45);
+    }
+
+    /* Camada de vídeo de fundo acelerada por GPU */
+    .video-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      display: none;
+      contain: strict;
+    }
+
+    .video-stage.is-active {
+      display: block;
+    }
+
+    .video-stage video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.72;
+      transform: translate3d(0, 0, 0);
+      will-change: transform;
+      backface-visibility: hidden;
+    }
+
+    .video-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 50% 25%, rgba(255, 42, 133, 0.14) 0%, transparent 62%),
+        linear-gradient(180deg, rgba(8, 3, 20, 0.62) 0%, rgba(16, 6, 38, 0.56) 50%, rgba(9, 4, 24, 0.92) 100%);
+    }
+
+    /* Container principal adaptável PC e Celular */
+    .app-shell {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 18px 16px 48px;
+    }
+
+    body.device-mobile .app-shell {
+      max-width: 100%;
+      padding: 12px 12px 44px;
+    }
+
+    body.device-desktop .app-shell {
+      max-width: 700px;
+      padding: 24px 20px 56px;
+    }
+
+    /* Barra superior */
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .brand-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--neon-cyan);
+      text-shadow: 0 0 10px rgba(0, 245, 212, 0.5);
+      user-select: none;
+      padding: 6px 8px;
+      border-radius: 8px;
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Botões padrão */
+    .btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(20, 9, 48, 0.88);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 38px;
+      transition: transform 0.14s ease, border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+
+    .btn:hover:not(:disabled) {
+      border-color: var(--neon-pink);
+      box-shadow: 0 0 14px rgba(255, 42, 133, 0.35);
+      transform: translateY(-1px);
+    }
+
+    .btn:active:not(:disabled) {
+      transform: translateY(0);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-sm {
+      font-size: 0.78rem;
+      padding: 7px 11px;
+      min-height: 34px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ff2a85 0%, #c026d3 100%);
+      border-color: rgba(255, 119, 233, 0.65);
+      color: #ffffff;
+      box-shadow: 0 0 16px rgba(255, 42, 133, 0.38);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      box-shadow: 0 0 22px rgba(255, 42, 133, 0.65);
+    }
+
+    .btn-cyan {
+      border-color: rgba(0, 245, 212, 0.55);
+      color: #c8fff6;
+      background: rgba(0, 245, 212, 0.12);
+    }
+
+    .btn-cyan:hover:not(:disabled) {
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 16px rgba(0, 245, 212, 0.4);
+    }
+
+    .btn-danger {
+      border-color: rgba(255, 77, 109, 0.5);
+      color: #ffb3c1;
+      background: rgba(255, 42, 85, 0.14);
+    }
+
+    .btn-danger:hover:not(:disabled) {
+      border-color: #ff4d6d;
+      box-shadow: 0 0 14px rgba(255, 77, 109, 0.4);
+    }
+
+    /* Cartão de perfil */
+    .profile-card {
+      background: linear-gradient(180deg, rgba(22, 8, 52, 0.92) 0%, rgba(14, 5, 34, 0.95) 100%);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      text-align: center;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .avatar-box {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      border: 2px solid var(--neon-pink);
+      background: radial-gradient(circle at 30% 25%, #37106e 0%, #12062b 75%);
+      box-shadow: 0 0 22px rgba(255, 42, 133, 0.5), 0 0 38px rgba(0, 245, 212, 0.24);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .profile-name {
+      font-size: clamp(1.45rem, 4.4vw, 2.05rem);
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: #ffffff;
+      text-shadow: 0 0 14px rgba(255, 42, 133, 0.65), 0 0 30px rgba(0, 245, 212, 0.22);
+      word-break: break-word;
+      cursor: pointer;
+      display: inline-block;
+      border-radius: var(--radius-sm);
+      padding: 3px 10px;
+      transition: background 0.18s ease;
+    }
+
+    .profile-name:hover {
+      background: rgba(255, 42, 133, 0.14);
+    }
+
+    .profile-bio {
+      margin: 8px auto 0;
+      max-width: 500px;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: var(--text-muted);
+      cursor: pointer;
+      border-radius: var(--radius-sm);
+      padding: 4px 10px;
+      transition: background 0.18s ease;
+    }
+
+    .profile-bio:hover {
+      background: rgba(0, 245, 212, 0.1);
+    }
+
+    .profile-actions {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .profile-editor {
+      display: none;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      text-align: left;
+    }
+
+    .profile-editor.is-open {
+      display: block;
+    }
+
+    /* Painel de controle de áudio / vídeo */
+    .media-bar {
+      background: var(--card-bg);
+      border: 1px solid rgba(0, 245, 212, 0.28);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .media-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .volume-control {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 1;
+      min-width: 180px;
+    }
+
+    .volume-control input[type="range"] {
+      flex: 1;
+      accent-color: var(--neon-cyan);
+      cursor: pointer;
+      height: 6px;
+    }
+
+    .media-badge {
+      font-size: 0.75rem;
+      color: var(--neon-cyan);
+      background: rgba(0, 245, 212, 0.1);
+      border: 1px solid rgba(0, 245, 212, 0.3);
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+
+    .autoplay-notice {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: rgba(255, 230, 0, 0.12);
+      border: 1px solid rgba(255, 230, 0, 0.45);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      font-size: 0.8rem;
+      color: #fff5b8;
+    }
+
+    .autoplay-notice.is-visible {
+      display: flex;
+    }
+
+    /* Busca e filtros por tag */
+    .filter-box {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .search-input {
+      width: 100%;
+      background: rgba(14, 6, 36, 0.9);
+      border: 1px solid rgba(255, 42, 133, 0.32);
+      border-radius: var(--radius-md);
+      padding: 11px 14px;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 14px rgba(0, 245, 212, 0.25);
+    }
+
+    .tag-tabs {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .tag-chip {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(20, 8, 46, 0.8);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .tag-chip:hover {
+      border-color: var(--neon-pink);
+      color: #ffffff;
+    }
+
+    .tag-chip.is-active {
+      background: linear-gradient(135deg, rgba(255, 42, 133, 0.32), rgba(0, 245, 212, 0.24));
+      border-color: var(--neon-cyan);
+      color: #ffffff;
+      box-shadow: 0 0 12px rgba(0, 245, 212, 0.28);
+    }
+
+    /* Lista e cartões de links */
+    .links-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: linear-gradient(135deg, rgba(22, 9, 52, 0.92) 0%, rgba(13, 5, 32, 0.95) 100%);
+      border: 1px solid rgba(255, 42, 133, 0.34);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      transition: transform 0.16s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .link-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--neon-cyan);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), 0 0 16px rgba(0, 245, 212, 0.22);
+    }
+
+    .link-card.is-pinned {
+      border-color: rgba(255, 230, 0, 0.55);
+      box-shadow: 0 0 16px rgba(255, 230, 0, 0.14);
+    }
+
+    .link-main {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      min-width: 0;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .link-icon-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.92rem;
+      color: #ffffff;
+      background: linear-gradient(135deg, rgba(255, 42, 133, 0.35), rgba(0, 245, 212, 0.28));
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      overflow: hidden;
+    }
+
+    .link-icon-badge img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .link-text-wrap {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .link-title-row {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .link-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
+      word-break: break-word;
+    }
+
+    .pin-pill {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #16092b;
+      background: var(--neon-gold);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .tag-pill {
+      font-size: 0.7rem;
+      color: var(--neon-cyan);
+      background: rgba(0, 245, 212, 0.12);
+      border: 1px solid rgba(0, 245, 212, 0.28);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .link-url-preview {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .link-actions {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      appearance: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-main);
+      font-size: 0.86rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+    }
+
+    .icon-btn:hover:not(:disabled) {
+      border-color: var(--neon-cyan);
+      background: rgba(0, 245, 212, 0.15);
+    }
+
+    .icon-btn:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    .icon-btn.is-pinned {
+      color: var(--neon-gold);
+      border-color: rgba(255, 230, 0, 0.55);
+    }
+
+    .icon-btn.delete-btn:hover:not(:disabled) {
+      border-color: #ff4d6d;
+      background: rgba(255, 77, 109, 0.2);
+      color: #ffb3c1;
+    }
+
+    /* Estado vazio */
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 28px 18px;
+      background: var(--card-bg);
+      border: 1px dashed rgba(255, 42, 133, 0.4);
+      border-radius: var(--radius-md);
+      color: var(--text-muted);
+    }
+
+    .empty-state.is-visible {
+      display: block;
+    }
+
+    /* Bloco de notas para recados */
+    .notepad-card {
+      margin-top: 18px;
+      background: linear-gradient(180deg, rgba(22, 8, 52, 0.92) 0%, rgba(14, 5, 34, 0.95) 100%);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .notepad-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .notepad-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .notepad-textarea {
+      width: 100%;
+      min-height: 118px;
+      resize: vertical;
+      background: rgba(8, 3, 22, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-md);
+      padding: 11px 13px;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      outline: none;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .notepad-textarea:focus {
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 14px rgba(0, 245, 212, 0.24);
+    }
+
+    body[data-theme="frutiger-aero"] .notepad-card,
+    body[data-theme="frutiger-eco"] .notepad-card,
+    body[data-theme="frutiger-aqua"] .notepad-card,
+    body[data-theme="technozen"] .notepad-card,
+    body[data-theme="dreamcore"] .notepad-card {
+      background: rgba(255, 255, 255, 0.52);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    body[data-theme="frutiger-aero"] .notepad-textarea,
+    body[data-theme="frutiger-eco"] .notepad-textarea,
+    body[data-theme="frutiger-aqua"] .notepad-textarea,
+    body[data-theme="technozen"] .notepad-textarea,
+    body[data-theme="dreamcore"] .notepad-textarea {
+      background: rgba(255, 255, 255, 0.78);
+      color: #092032;
+      border-color: rgba(255, 255, 255, 0.9);
+    }
+
+    body[data-theme="win95"] .notepad-card {
+      background: #c0c0c0;
+      color: #000000;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+      box-shadow: none;
+    }
+
+    body[data-theme="win95"] .notepad-textarea {
+      background: #ffffff;
+      color: #000000;
+      border-color: #404040;
+    }
+
+    /* Rodapé */
+    .site-footer {
+      margin-top: 26px;
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* Modais */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(4, 1, 12, 0.56);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.is-open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 460px;
+      background: linear-gradient(180deg, #170838 0%, #0d0422 100%);
+      border: 1px solid rgba(255, 42, 133, 0.5);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75), 0 0 28px rgba(255, 42, 133, 0.25);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .modal-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .field-group {
+      margin-bottom: 12px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+
+    .field-input {
+      width: 100%;
+      background: rgba(8, 3, 22, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .field-input:focus {
+      border-color: var(--neon-cyan);
+    }
+
+    .inline-error {
+      display: none;
+      margin-top: 5px;
+      font-size: 0.78rem;
+      color: #ff758f;
+    }
+
+    .inline-error.is-visible {
+      display: block;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .modal-footer {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Toast discreto */
+    .toast-banner {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      z-index: 80;
+      background: rgba(14, 6, 38, 0.96);
+      border: 1px solid var(--neon-cyan);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6), 0 0 16px rgba(0, 245, 212, 0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      max-width: 92vw;
+      text-align: center;
+    }
+
+    .toast-banner.is-visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 520px) {
+      .link-card {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .link-actions {
+        justify-content: flex-end;
+        padding-top: 8px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      }
+    }
+
+    /* ==========================================================================
+       EFEITOS NAS LETRAS (INSPIRADO NO PHOTOSCAPE X + PERSONALIZAÇÃO AVANÇADA)
+       ========================================================================== */
+    .profile-name {
+      font-family: var(--custom-font-family);
+      letter-spacing: var(--custom-letter-spacing);
+    }
+
+    body.effect-apply-links .link-title {
+      font-family: var(--custom-font-family);
+      letter-spacing: var(--custom-letter-spacing);
+    }
+
+    body.custom-text-uppercase .profile-name,
+    body.custom-text-uppercase.effect-apply-links .link-title {
+      text-transform: uppercase;
+    }
+
+    body.custom-text-color-on .profile-name,
+    body.custom-text-color-on.effect-apply-links .link-title {
+      color: var(--custom-text-color) !important;
+      -webkit-text-fill-color: var(--custom-text-color);
+    }
+
+    body.custom-text-outline-on .profile-name,
+    body.custom-text-outline-on.effect-apply-links .link-title {
+      -webkit-text-stroke: 2px var(--custom-outline-color) !important;
+      paint-order: stroke fill;
+    }
+
+    /* 1. Contorno Grosso + Brilho Externo (estilo "Abecacio" da foto) */
+    body[data-text-effect="outline-glow"] .profile-name,
+    body.effect-apply-links[data-text-effect="outline-glow"] .link-title {
+      color: var(--custom-text-color) !important;
+      -webkit-text-stroke: 2px var(--custom-outline-color);
+      paint-order: stroke fill;
+      text-shadow:
+        -2px -2px 0 var(--custom-outline-color),
+         2px -2px 0 var(--custom-outline-color),
+        -2px  2px 0 var(--custom-outline-color),
+         2px  2px 0 var(--custom-outline-color),
+         0 0 12px var(--custom-glow-color),
+         0 0 24px var(--custom-glow-color) !important;
+    }
+
+    /* 2. Camada Dupla / Sombra Deslocada (estilo "Text" sobre "Text" preto) */
+    body[data-text-effect="double-layer"] .profile-name,
+    body.effect-apply-links[data-text-effect="double-layer"] .link-title {
+      color: var(--custom-text-color) !important;
+      -webkit-text-stroke: 1.5px var(--custom-outline-color);
+      paint-order: stroke fill;
+      text-shadow:
+        4px 4px 0 var(--custom-shadow-color),
+        6px 6px 0 rgba(0, 0, 0, 0.45) !important;
+    }
+
+    /* 3. Relevo 3D / Entalhe Empilhado */
+    body[data-text-effect="3d-emboss"] .profile-name,
+    body.effect-apply-links[data-text-effect="3d-emboss"] .link-title {
+      color: var(--custom-text-color) !important;
+      text-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.45),
+        1px 2px 0 var(--custom-shadow-color),
+        2px 3px 0 var(--custom-shadow-color),
+        3px 4px 0 #11081f,
+        4px 5px 0 #090412,
+        0 8px 16px rgba(0, 0, 0, 0.55) !important;
+    }
+
+    /* 4. Textura Desgastada / Grunge */
+    body[data-text-effect="grunge"]:not(.custom-text-color-on) .profile-name,
+    body.effect-apply-links[data-text-effect="grunge"]:not(.custom-text-color-on) .link-title {
+      color: var(--custom-text-color) !important;
+      background-image:
+        radial-gradient(circle, transparent 22%, var(--custom-text-color) 24%),
+        repeating-linear-gradient(45deg, var(--custom-text-color) 0px, var(--custom-text-color) 4px, transparent 4px, transparent 6px);
+      background-size: 9px 9px, 12px 12px;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(2px 2px 0 var(--custom-shadow-color));
+      text-transform: uppercase;
+    }
+
+    body[data-text-effect="grunge"].custom-text-color-on .profile-name,
+    body.effect-apply-links[data-text-effect="grunge"].custom-text-color-on .link-title {
+      background-image: none;
+      -webkit-background-clip: initial;
+      background-clip: initial;
+      -webkit-text-fill-color: var(--custom-text-color);
+      color: var(--custom-text-color) !important;
+      text-transform: uppercase;
+    }
+
+    /* Camadas extras combináveis (Sombra projetada + Brilho externo) */
+    body.custom-text-shadow-on:not(.custom-text-glow-on) .profile-name,
+    body.custom-text-shadow-on:not(.custom-text-glow-on).effect-apply-links .link-title {
+      text-shadow: 3px 4px 0 var(--custom-shadow-color), 0 6px 14px rgba(0, 0, 0, 0.55) !important;
+    }
+
+    body.custom-text-glow-on:not(.custom-text-shadow-on) .profile-name,
+    body.custom-text-glow-on:not(.custom-text-shadow-on).effect-apply-links .link-title {
+      text-shadow: 0 0 10px var(--custom-glow-color), 0 0 22px var(--custom-glow-color) !important;
+    }
+
+    body.custom-text-shadow-on.custom-text-glow-on .profile-name,
+    body.custom-text-shadow-on.custom-text-glow-on.effect-apply-links .link-title {
+      text-shadow:
+        3px 4px 0 var(--custom-shadow-color),
+        0 0 12px var(--custom-glow-color),
+        0 0 24px var(--custom-glow-color) !important;
+    }
+
+    .text-custom-panel {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .text-custom-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+    }
+
+    .text-layer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: 8px;
+      background: rgba(0, 0, 0, 0.18);
+    }
+
+    .mini-color-input {
+      width: 34px;
+      height: 26px;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      border-radius: 6px;
+      background: transparent;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    /* ==========================================================================
+       MODAL DE CONFIGURAÇÕES DE APARÊNCIA (GRADE DE TEMAS E EFEITOS)
+       ========================================================================== */
+    .appearance-modal-card {
+      max-width: 620px;
+      max-height: 88vh;
+      overflow-y: auto;
+    }
+
+    .theme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+
+    .theme-option-btn {
+      appearance: none;
+      text-align: left;
+      padding: 10px;
+      border-radius: 12px;
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      background: rgba(16, 8, 38, 0.72);
+      color: inherit;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: transform 0.15s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .theme-option-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--neon-cyan);
+    }
+
+    .theme-option-btn.is-selected {
+      border-color: #22d3ee;
+      box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.35), 0 6px 16px rgba(0, 0, 0, 0.35);
+    }
+
+    .theme-swatch-bar {
+      height: 22px;
+      border-radius: 7px;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      width: 100%;
+    }
+
+    .theme-option-name {
+      font-size: 0.82rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .theme-option-desc {
+      font-size: 0.7rem;
+      opacity: 0.82;
+      line-height: 1.25;
+    }
+
+    .effect-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .effect-option-btn {
+      appearance: none;
+      padding: 10px;
+      border-radius: 10px;
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      background: rgba(16, 8, 38, 0.72);
+      color: inherit;
+      cursor: pointer;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      transition: border-color 0.16s ease, transform 0.14s ease;
+    }
+
+    .effect-option-btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--neon-pink);
+    }
+
+    .effect-option-btn.is-selected {
+      border-color: #22d3ee;
+      box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.32);
+    }
+
+    .effect-preview-word {
+      font-size: 1.05rem;
+      font-weight: 800;
+      padding: 2px 6px;
+    }
+
+    .color-swatches-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .color-dot-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+      transition: transform 0.14s ease;
+    }
+
+    .color-dot-btn:hover {
+      transform: scale(1.12);
+    }
+  </style>
+</head>
+<body>
+  <!-- Camadas visuais Retrowave -->
+  <div id="retroSunWrap" class="retro-sun-wrap" aria-hidden="true">
+    <div class="retro-sun"></div>
+  </div>
+  <div id="retroGridWrap" class="retro-grid-wrap" aria-hidden="true">
+    <div class="retro-grid"></div>
+  </div>
+
+  <!-- Papel de parede personalizado do tema -->
+  <div id="themeWallpaperLayer" class="theme-wallpaper-layer" aria-hidden="true"></div>
+  <!-- Plano de fundo padrão automático do tema (estilo das imagens enviadas) -->
+  <div id="themeDefaultArtLayer" class="theme-default-art-layer" aria-hidden="true"></div>
+
+  <!-- Bolhas / Ambiente dos temas Frutiger & Dreamcore -->
+  <div id="themeAmbience" class="theme-ambience" aria-hidden="true">
+    <div class="aero-bubble b1"></div>
+    <div class="aero-bubble b2"></div>
+    <div class="aero-bubble b3"></div>
+    <div class="aero-bubble b4"></div>
+  </div>
+
+  <!-- Pista de dança e globo espelhado do tema Anos 70 -->
+  <div id="discoFloorOverlay" class="disco-floor-overlay" aria-hidden="true">
+    <div class="disco-ball-wrap"></div>
+    <div class="disco-dance-grid"></div>
+  </div>
+
+  <!-- Partículas temáticas animadas (Matrix, Bolhas, Folhas, Estrelas, Pixels) -->
+  <canvas id="themeParticlesCanvas" class="theme-particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Camada do vídeo de fundo com áudio -->
+  <div id="videoStage" class="video-stage" aria-hidden="true">
+    <video id="bgVideo" playsinline loop preload="metadata"></video>
+    <div class="video-scrim"></div>
+  </div>
+
+  <!-- Notificação rápida -->
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <!-- Conteúdo principal -->
+  <main class="app-shell">
+    <div id="epilepsyNoticeBanner" class="epilepsy-notice-banner" role="region" aria-label="Aviso de fotossensibilidade">
+      <span>
+        <strong>Aviso de fotossensibilidade (epilepsia):</strong> este site possui luzes, brilhos e partículas animadas. Se você tem sensibilidade a estímulos visuais ou epilepsia fotossensível, pode pausar partículas/animações a qualquer momento.
+      </span>
+      <div style="display:flex; gap:6px; flex-wrap:wrap;">
+        <button id="pauseVisualsFromNoticeBtn" type="button" class="btn btn-sm btn-cyan">Reduzir animações</button>
+        <button id="dismissEpilepsyNoticeBtn" type="button" class="btn btn-sm">Entendi</button>
+      </div>
+    </div>
+
+    <header class="top-bar">
+      <div style="display:flex; align-items:center; gap:8px;">
+        <button
+          id="openAppearanceBtn"
+          type="button"
+          class="aero-gear-btn"
+          title="Temas Frutiger Aero, Retrowave & Efeitos de Texto"
+          aria-label="Abrir configurações de temas e letras"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+        <span class="brand-tag">// SYNTH-HUB</span>
+      </div>
+      <div class="top-actions">
+        <button id="saveAllBtn" type="button" class="btn btn-cyan">
+          Salvar tudo
+        </button>
+        <button id="topSoundBtn" type="button" class="btn">
+          Som: Ligado
+        </button>
+        <button id="openVideoModalBtn" type="button" class="btn">
+          Vídeo com Música
+        </button>
+        <button id="openAddModalBtn" type="button" class="btn btn-primary">
+          + Adicionar link
+        </button>
+      </div>
+    </header>
+
+    <!-- Perfil -->
+    <section class="profile-card" aria-label="Perfil do usuário">
+      <div class="avatar-box" aria-hidden="true">
+        <svg width="46" height="46" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="28" stroke="#00f5d4" stroke-width="2.5" stroke-dasharray="5 4" />
+          <path d="M18 35C18 25.6 24.3 19 32 19C39.7 19 46 25.6 46 35" stroke="#ff77e9" stroke-width="3.5" stroke-linecap="round" />
+          <rect x="13" y="32" width="7" height="12" rx="3" fill="#ff2a85" />
+          <rect x="44" y="32" width="7" height="12" rx="3" fill="#ff2a85" />
+          <path d="M24 44C27 48 37 48 40 44" stroke="#ffe600" stroke-width="3" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <h1 id="displayNameText" class="profile-name">@seunome</h1>
+      <p id="displayBioText" class="profile-bio">Minhas redes principais, contas secundárias e projetos.</p>
+
+      <div class="profile-actions">
+        <button id="toggleEditProfileBtn" type="button" class="btn btn-sm">
+          Editar perfil
+        </button>
+        <button id="resetProfileBtn" type="button" class="btn btn-sm">
+          Restaurar perfil padrão
+        </button>
+      </div>
+
+      <form id="profileEditorForm" class="profile-editor" novalidate>
+        <div class="field-group">
+          <label for="profileNameInput" class="field-label">Nome ou @arroba</label>
+          <input id="profileNameInput" type="text" class="field-input" placeholder="@seunome" maxlength="60" />
+        </div>
+        <div class="field-group">
+          <label for="profileBioInput" class="field-label">Bio / Descrição curta</label>
+          <input id="profileBioInput" type="text" class="field-input" placeholder="Minhas redes e projetos..." maxlength="180" />
+        </div>
+        <div class="modal-footer">
+          <button id="cancelProfileEditBtn" type="button" class="btn btn-sm">Cancelar</button>
+          <button type="submit" class="btn btn-sm btn-primary">Salvar perfil</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Barra de áudio e vídeo de fundo -->
+    <section class="media-bar" aria-label="Controles de vídeo e som">
+      <div class="media-row">
+        <span id="mediaStatusBadge" class="media-badge">Sem vídeo ativo</span>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <button id="toggleSoundBtn" type="button" class="btn btn-sm">Som: Ligado</button>
+          <button id="toggleVideoPlayBtn" type="button" class="btn btn-sm" disabled>Pausar vídeo</button>
+          <button id="removeVideoBtn" type="button" class="btn btn-sm btn-danger" disabled>Remover vídeo</button>
+        </div>
+      </div>
+
+      <div class="media-row">
+        <label class="volume-control" for="volumeSlider">
+          <span style="font-size:0.8rem;">Volume</span>
+          <input id="volumeSlider" type="range" min="0" max="100" value="65" />
+          <span id="volumeValueText" style="font-size:0.8rem; min-width:34px; text-align:right;">65%</span>
+        </label>
+      </div>
+
+      <div id="autoplayNotice" class="autoplay-notice">
+        <span>O navegador iniciou o vídeo sem som. Clique ao lado para ativar a música:</span>
+        <button id="unmuteQuickBtn" type="button" class="btn btn-sm btn-cyan">Ativar som agora</button>
+      </div>
+    </section>
+
+    <!-- Busca e abas de categorias -->
+    <section class="filter-box" aria-label="Filtrar links">
+      <input
+        id="searchInput"
+        type="search"
+        class="search-input"
+        placeholder="Buscar link por nome, URL ou categoria..."
+        aria-label="Buscar link"
+      />
+      <div id="tagTabs" class="tag-tabs" role="tablist" aria-label="Categorias"></div>
+    </section>
+
+    <!-- Lista de links -->
+    <section id="linksList" class="links-list" aria-label="Lista de links"></section>
+
+    <!-- Estado vazio -->
+    <div id="emptyState" class="empty-state">
+      <p style="margin-bottom:12px;">Nenhum link encontrado com esse filtro.</p>
+      <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+        <button id="resetFiltersBtn" type="button" class="btn btn-sm">Limpar filtros</button>
+        <button id="emptyAddBtn" type="button" class="btn btn-sm btn-primary">+ Adicionar link</button>
+      </div>
+    </div>
+
+    <!-- Bloco de notas / recado -->
+    <section class="notepad-card" aria-label="Bloco de notas e recados">
+      <div class="notepad-header">
+        <h2 class="notepad-title">Bloco de notas / Recado</h2>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <button id="copyNoteBtn" type="button" class="btn btn-sm">Copiar recado</button>
+          <button id="clearNoteBtn" type="button" class="btn btn-sm btn-danger">Limpar</button>
+        </div>
+      </div>
+      <textarea
+        id="quickNoteTextarea"
+        class="notepad-textarea"
+        maxlength="1200"
+        placeholder="Escreva aqui o seu recado ou anotação..."
+        aria-label="Escrever recado no bloco de notas"
+      ></textarea>
+    </section>
+
+    <!-- Rodapé com salvar e exportar -->
+    <footer class="site-footer">
+      <p id="saveStatusText" style="margin-bottom:10px;">SYNTH//HUB • Pronto</p>
+      <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+        <button id="footerSaveAllBtn" type="button" class="btn btn-sm btn-cyan">Salvar tudo agora</button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Modal: Adicionar / Editar Link -->
+  <div id="addLinkModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="addLinkModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="addLinkModalTitle" class="modal-title">Adicionar novo link</h2>
+        <button id="closeAddModalBtn" type="button" class="icon-btn" aria-label="Fechar">✕</button>
+      </div>
+      <form id="addLinkForm" novalidate>
+        <div class="field-group">
+          <label for="linkTitleInput" class="field-label">Nome do link / rede social *</label>
+          <input id="linkTitleInput" type="text" class="field-input" placeholder="Ex.: Instagram, Canal YouTube, Discord..." required />
+        </div>
+        <div class="field-group">
+          <label for="linkUrlInput" class="field-label">Endereço (URL) *</label>
+          <input id="linkUrlInput" type="text" class="field-input" placeholder="Ex.: instagram.com/seunome" required />
+          <p id="linkUrlError" class="inline-error">Informe um nome e um link válido (ex.: https://site.com).</p>
+        </div>
+        <div class="field-group">
+          <label for="linkTagInput" class="field-label">Categoria / Tag</label>
+          <input id="linkTagInput" type="text" class="field-input" placeholder="Ex.: Social, Vídeo, Jogos, Música..." />
+        </div>
+        <div class="field-group">
+          <label for="linkImageFileInput" class="field-label">Imagem ou ícone do botão (opcional — arquivo local)</label>
+          <input id="linkImageFileInput" type="file" accept="image/*" class="field-input" />
+        </div>
+        <div class="field-group">
+          <label for="linkImageUrlInput" class="field-label">Ou cole o link (URL) de uma imagem</label>
+          <input id="linkImageUrlInput" type="text" class="field-input" placeholder="https://exemplo.com/icone.png" />
+          <p id="linkImageError" class="inline-error">URL de imagem inválida.</p>
+        </div>
+        <div id="editLinkImageControls" class="field-group" style="display:none;">
+          <label class="checkbox-row">
+            <input id="removeLinkImageInput" type="checkbox" />
+            <span>Remover imagem personalizada atual</span>
+          </label>
+        </div>
+        <div class="field-group">
+          <label class="checkbox-row">
+            <input id="linkPinnedInput" type="checkbox" />
+            <span>Fixar este link no topo</span>
+          </label>
+        </div>
+        <div class="modal-footer">
+          <button id="cancelAddLinkBtn" type="button" class="btn btn-sm">Cancelar</button>
+          <button type="submit" class="btn btn-sm btn-primary">Adicionar link</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Vídeo de Fundo com Música -->
+  <div id="videoModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="videoModalTitle" class="modal-title">Vídeo de fundo com música</h2>
+        <button id="closeVideoModalBtn" type="button" class="icon-btn" aria-label="Fechar">✕</button>
+      </div>
+      <form id="videoForm" novalidate>
+        <div class="field-group">
+          <label for="videoFileInput" class="field-label">Escolher vídeo do dispositivo (.mp4, .webm)</label>
+          <input id="videoFileInput" type="file" accept="video/*" class="field-input" />
+        </div>
+        <div class="field-group">
+          <label for="videoUrlInput" class="field-label">Ou colar link direto do vídeo (.mp4 / .webm)</label>
+          <input id="videoUrlInput" type="text" class="field-input" placeholder="https://exemplo.com/meu-video.mp4" />
+          <p id="videoError" class="inline-error">Selecione um arquivo de vídeo ou cole uma URL válida.</p>
+        </div>
+        <div class="modal-footer">
+          <button id="cancelVideoModalBtn" type="button" class="btn btn-sm">Cancelar</button>
+          <button type="submit" class="btn btn-sm btn-primary">Aplicar vídeo</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Temas Frutiger Aero, Matrix & Efeitos de Letras -->
+  <div id="appearanceModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="appearanceModalTitle">
+    <div class="modal-card appearance-modal-card">
+      <div class="modal-header">
+        <h2 id="appearanceModalTitle" class="modal-title">Temas & Efeitos de Letras</h2>
+        <button id="closeAppearanceModalBtn" type="button" class="icon-btn" aria-label="Fechar">✕</button>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label">1. Escolha o Tema Visual (10 estilos prontos)</label>
+        <div id="themeGrid" class="theme-grid"></div>
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-top:6px;">
+          <label class="checkbox-row">
+            <input id="particlesEnabledInput" type="checkbox" checked />
+            <span>Ativar partículas animadas do tema na tela</span>
+          </label>
+          <button id="toggleParticlesBtn" type="button" class="btn btn-sm">Partículas: Ligadas</button>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label">1. Escolha o Tema Visual (11 estilos prontos)</label>
+        <div id="themeGrid" class="theme-grid"></div>
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-top:6px;">
+          <label class="checkbox-row">
+            <input id="particlesEnabledInput" type="checkbox" checked />
+            <span>Ativar partículas animadas do tema na tela</span>
+          </label>
+          <button id="toggleParticlesBtn" type="button" class="btn btn-sm">Partículas: Ligadas</button>
+        </div>
+
+        <div class="text-custom-panel" style="margin-top:10px;">
+          <div class="text-layer-row">
+            <label class="checkbox-row">
+              <input id="colorblindModeInput" type="checkbox" />
+              <span>Modo daltônico (ajuste de contraste e cores)</span>
+            </label>
+            <button id="toggleColorblindBtn" type="button" class="btn btn-sm">Daltônico: Desligado</button>
+          </div>
+          <div class="text-layer-row">
+            <label class="checkbox-row">
+              <input id="epilepsyWarningEnabledInput" type="checkbox" checked />
+              <span>Exibir aviso de fotossensibilidade / epilepsia</span>
+            </label>
+            <button id="toggleEpilepsyNoticeBtn" type="button" class="btn btn-sm">Aviso: Ativo</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label">3. Personalização Detalhada da Letra (Fonte, Sombra, Contorno & Brilho)</label>
+        <div class="text-custom-panel">
+          <div class="text-custom-grid">
+            <div>
+              <label for="textFontFamilySelect" class="field-label">Estilo da Fonte</label>
+              <select id="textFontFamilySelect" class="field-input" style="padding:8px 10px;">
+                <option value="theme">Padrão do Tema</option>
+                <option value="'Impact', 'Arial Black', sans-serif">Impact / Grossa (PhotoScape)</option>
+                <option value="'Arial Black', 'Segoe UI', sans-serif">Arial Black / Pesada</option>
+                <option value="ui-monospace, 'Courier New', monospace">Terminal / Retrô Monospace</option>
+                <option value="'Georgia', 'Times New Roman', serif">Clássica / Serifada</option>
+                <option value="'Comic Sans MS', 'Chalkboard SE', cursive">Divertida / Cartoon</option>
+              </select>
+            </div>
+            <div>
+              <label for="letterSpacingRange" class="field-label">Espaçamento das Letras (<span id="letterSpacingValueText">3</span>px)</label>
+              <input id="letterSpacingRange" type="range" min="0" max="12" value="1" style="width:100%; accent-color:var(--neon-cyan); margin-top:8px;" />
+            </div>
+          </div>
+
+          <div class="text-custom-grid">
+            <div class="text-layer-row">
+              <label class="checkbox-row">
+                <input id="customTextColorEnabledInput" type="checkbox" />
+                <span>Cor da letra</span>
+              </label>
+              <input id="customTextColorInput" type="color" value="#ffffff" class="mini-color-input" aria-label="Cor principal da letra" />
+            </div>
+
+            <div class="text-layer-row">
+              <label class="checkbox-row">
+                <input id="customOutlineEnabledInput" type="checkbox" />
+                <span>Contorno (borda)</span>
+              </label>
+              <input id="customOutlineColorInput" type="color" value="#090314" class="mini-color-input" aria-label="Cor do contorno" />
+            </div>
+
+            <div class="text-layer-row">
+              <label class="checkbox-row">
+                <input id="customShadowEnabledInput" type="checkbox" />
+                <span>Sombra projetada</span>
+              </label>
+              <input id="customShadowColorInput" type="color" value="#000000" class="mini-color-input" aria-label="Cor da sombra" />
+            </div>
+
+            <div class="text-layer-row">
+              <label class="checkbox-row">
+                <input id="customGlowEnabledInput" type="checkbox" />
+                <span>Brilho externo (neon)</span>
+              </label>
+              <input id="customGlowColorInput" type="color" value="#ff2a85" class="mini-color-input" aria-label="Cor do brilho externo" />
+            </div>
+          </div>
+
+          <div style="display:flex; gap:14px; flex-wrap:wrap;">
+            <label class="checkbox-row">
+              <input id="customUppercaseInput" type="checkbox" />
+              <span>TUDO EM MAIÚSCULO</span>
+            </label>
+            <label class="checkbox-row">
+              <input id="applyEffectToLinksInput" type="checkbox" />
+              <span>Aplicar também nos nomes dos botões de links</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button id="resetAppearanceBtn" type="button" class="btn btn-sm">Restaurar Retrowave</button>
+        <button id="doneAppearanceBtn" type="button" class="btn btn-sm btn-primary">Concluir</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Configuração embutida para o arquivo exportado -->
+  <script id="embeddedSiteConfig" type="application/json">null</script>
+  <script>
+    (function () {
+      "use strict";
+
+      const STORAGE_STATE_KEY = "synth_hub_state_v6";
+      const STORAGE_VIDEO_URL_KEY = "synth_hub_bg_video_url_v6";
+      const STORAGE_EDITOR_PIN_KEY = "synth_hub_editor_pin_v1";
+      const SESSION_EDITOR_UNLOCKED_KEY = "synth_hub_editor_unlocked_v1";
+
+      const IDB_NAME = "synth_hub_media_db_v1";
+      const IDB_STORE = "media_files";
+      const IDB_VIDEO_KEY = "bg_video_blob";
+      const IDB_LINK_IMAGE_PREFIX = "link_img_";
+      const IDB_THEME_BG_PREFIX = "theme_bg_";
+
+      const THEME_CATALOG = [
+        {
+          id: "retrowave",
+          name: "Retrowave / Synthwave",
+          desc: "Neon anos 80, sol retrô e grade",
+          swatch: "linear-gradient(135deg, #070212 0%, #ff2a85 55%, #00f5d4 100%)",
+        },
+        {
+          id: "frutiger-aero",
+          name: "Frutiger Aero",
+          desc: "Windows Vista/7, vidro, céu e bolhas",
+          swatch: "linear-gradient(135deg, #56ccf2 0%, #2f80ed 50%, #19b87a 100%)",
+        },
+        {
+          id: "frutiger-eco",
+          name: "Frutiger Eco",
+          desc: "Folhas verdes, sol e vidro limpo",
+          swatch: "linear-gradient(135deg, #fef9c3 0%, #4ade80 50%, #16a34a 100%)",
+        },
+        {
+          id: "frutiger-aqua",
+          name: "Frutiger Aqua",
+          desc: "Oceano tropical, água e turquesa",
+          swatch: "linear-gradient(135deg, #a5f3fc 0%, #06b6d4 52%, #0369a1 100%)",
+        },
+        {
+          id: "frutiger-metro",
+          name: "Frutiger Metro",
+          desc: "Blocos flat geométricos anos 2010",
+          swatch: "linear-gradient(135deg, #0ea5e9 0%, #10b981 35%, #f59e0b 70%, #ec4899 100%)",
+        },
+        {
+          id: "dark-aero",
+          name: "Dark Aero",
+          desc: "Vidro fumê noturno e brilho azul",
+          swatch: "linear-gradient(135deg, #020617 0%, #0284c7 55%, #38bdf8 100%)",
+        },
+        {
+          id: "technozen",
+          name: "Technozen",
+          desc: "Branco gelo, prata e azul calmo",
+          swatch: "linear-gradient(135deg, #ffffff 0%, #cbd5e1 55%, #0284c7 100%)",
+        },
+        {
+          id: "win95",
+          name: "Windows 95 / 98",
+          desc: "Janelas cinzas 3D e barra azul",
+          swatch: "linear-gradient(135deg, #008080 0%, #000080 50%, #c0c0c0 51%, #c0c0c0 100%)",
+        },
+        {
+          id: "dreamcore",
+          name: "Dreamcore",
+          desc: "Nuvens pastel surreais e nostálgicas",
+          swatch: "linear-gradient(135deg, #fbcfe8 0%, #ddd6fe 50%, #bae6fd 100%)",
+        },
+        {
+          id: "matrix",
+          name: "Matrix / Terminal Verde",
+          desc: "PC antigo com códigos verdes caindo",
+          swatch: "linear-gradient(135deg, #000802 0%, #004d14 55%, #00ff41 100%)",
+        },
+        {
+          id: "disco-70s",
+          name: "Anos 70 Disco",
+          desc: "Globo espelhado, pista de dança e brilho",
+          swatch: "linear-gradient(135deg, #3b0764 0%, #ff2a85 55%, #ffd700 100%)",
+        },
+      ];
+
+      const TEXT_EFFECT_CATALOG = [
+        {
+          id: "none",
+          name: "Padrão do Tema",
+          previewStyle: "",
+        },
+        {
+          id: "outline-glow",
+          name: "Contorno + Brilho",
+          previewStyle:
+            "color:#fff; -webkit-text-stroke:1.5px #090314; paint-order:stroke fill; text-shadow:0 0 8px #ff2a85, 0 0 14px #ff2a85;",
+        },
+        {
+          id: "double-layer",
+          name: "Camada Dupla",
+          previewStyle:
+            "color:#fff; -webkit-text-stroke:1px #ff2a85; paint-order:stroke fill; text-shadow:3px 3px 0 #080410;",
+        },
+        {
+          id: "3d-emboss",
+          name: "Relevo 3D / Entalhe",
+          previewStyle:
+            "color:#ef4444; text-shadow:1px 1px 0 #1f1235, 2px 2px 0 #11081f, 3px 3px 0 #090412;",
+        },
+        {
+          id: "grunge",
+          name: "Textura Grunge",
+          previewStyle:
+            "color:#f43f5e; letter-spacing:0.06em; text-transform:uppercase; filter:drop-shadow(1px 1px 0 #000);",
+        },
+      ];
+
+      const DEFAULT_APPEARANCE = {
+        theme: "retrowave",
+        particlesEnabled: false,
+        colorblindMode: false,
+        epilepsyWarningEnabled: true,
+        epilepsyWarningDismissed: false,
+        themeWallpapers: {},
+        textEffect: "none",
+        textAccentColor: "#ff2a85",
+        fontFamily: "theme",
+        letterSpacing: 1,
+        customColorEnabled: false,
+        customColor: "#ffffff",
+        outlineEnabled: false,
+        outlineColor: "#090314",
+        shadowEnabled: false,
+        shadowColor: "#000000",
+        glowEnabled: false,
+        glowColor: "#ff2a85",
+        uppercase: false,
+        applyEffectToLinks: false,
+      };
+
+      const DEFAULT_PROFILE = {
+        displayName: "@seunome",
+        bio: "Minhas redes principais, contas secundárias e projetos.",
+        note: "",
+      };
+
+      const DEFAULT_LINKS = [
+        { id: "lnk_1", title: "Instagram", url: "https://instagram.com", tag: "Social", pinned: true },
+        { id: "lnk_2", title: "YouTube", url: "https://youtube.com", tag: "Vídeo", pinned: false },
+        { id: "lnk_3", title: "TikTok", url: "https://tiktok.com", tag: "Social", pinned: false },
+        { id: "lnk_4", title: "Spotify", url: "https://open.spotify.com", tag: "Música", pinned: false },
+      ];
+
+      function safeStorageGet(key) {
+        try {
+          return window.localStorage.getItem(key);
+        } catch (_err) {
+          return null;
+        }
+      }
+
+      function safeStorageSet(key, value) {
+        try {
+          window.localStorage.setItem(key, value);
+          return true;
+        } catch (_err) {
+          return false;
+        }
+      }
+
+      function safeStorageRemove(key) {
+        try {
+          window.localStorage.removeItem(key);
+        } catch (_err) {}
+      }
+
+      // IndexedDB para vídeos locais
+      function openMediaDb() {
+        return new Promise((resolve) => {
+          if (!("indexedDB" in window)) {
+            resolve(null);
+            return;
+          }
+          try {
+            const req = window.indexedDB.open(IDB_NAME, 1);
+            req.onupgradeneeded = (e) => {
+              const db = e.target.result;
+              if (!db.objectStoreNames.contains(IDB_STORE)) {
+                db.createObjectStore(IDB_STORE);
+              }
+            };
+            req.onsuccess = (e) => resolve(e.target.result);
+            req.onerror = () => resolve(null);
+          } catch (_err) {
+            resolve(null);
+          }
+        });
+      }
+
+      async function saveVideoBlobToDb(file) {
+        const db = await openMediaDb();
+        if (!db) return false;
+        const maxDurationSec = 40 * 60;
+        const durationSec = await inspectVideoDurationSeconds(file);
+        if (durationSec > maxDurationSec) {
+          showToast("Limite de 40 minutos: o vídeo excede a duração máxima permitida.");
+          return false;
+        }
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(IDB_STORE, "readwrite");
+            tx.objectStore(IDB_STORE).put(file, IDB_VIDEO_KEY);
+            tx.oncomplete = () => resolve(true);
+            tx.onerror = () => resolve(false);
+          } catch (_err) {
+            resolve(false);
+          }
+        });
+      }
+
+      function inspectVideoDurationSeconds(fileOrUrl) {
+        return new Promise((resolve) => {
+          const probe = document.createElement("video");
+          probe.preload = "metadata";
+          let createdTempUrl = "";
+          const cleanup = () => {
+            probe.removeAttribute("src");
+            probe.load();
+            if (createdTempUrl) {
+              try {
+                URL.revokeObjectURL(createdTempUrl);
+              } catch (_err) {}
+              createdTempUrl = "";
+            }
+          };
+          const timer = window.setTimeout(() => {
+            cleanup();
+            resolve(0);
+          }, 4500);
+
+          probe.onloadedmetadata = () => {
+            window.clearTimeout(timer);
+            const dur = Number(probe.duration);
+            cleanup();
+            resolve(Number.isFinite(dur) && dur > 0 ? dur : 0);
+          };
+          probe.onerror = () => {
+            window.clearTimeout(timer);
+            cleanup();
+            resolve(0);
+          };
+
+          if (fileOrUrl instanceof Blob) {
+            createdTempUrl = URL.createObjectURL(fileOrUrl);
+            probe.src = createdTempUrl;
+          } else if (typeof fileOrUrl === "string" && fileOrUrl) {
+            probe.src = fileOrUrl;
+          } else {
+            window.clearTimeout(timer);
+            resolve(0);
+          }
+        });
+      }
+
+      async function loadVideoBlobFromDb() {
+        const db = await openMediaDb();
+        if (!db) return null;
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(IDB_STORE, "readonly");
+            const req = tx.objectStore(IDB_STORE).get(IDB_VIDEO_KEY);
+            req.onsuccess = () => resolve(req.result || null);
+            req.onerror = () => resolve(null);
+          } catch (_err) {
+            resolve(null);
+          }
+        });
+      }
+
+      async function removeVideoBlobFromDb() {
+        const db = await openMediaDb();
+        if (!db) return;
+        try {
+          const tx = db.transaction(IDB_STORE, "readwrite");
+          tx.objectStore(IDB_STORE).delete(IDB_VIDEO_KEY);
+        } catch (_err) {}
+      }
+
+      // IndexedDB para imagens personalizadas de cada cartão de rede social
+      async function saveLinkImageBlobToDb(linkId, file) {
+        if (!linkId || !file) return false;
+        const db = await openMediaDb();
+        if (!db) return false;
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(IDB_STORE, "readwrite");
+            tx.objectStore(IDB_STORE).put(file, `${IDB_LINK_IMAGE_PREFIX}${linkId}`);
+            tx.oncomplete = () => resolve(true);
+            tx.onerror = () => resolve(false);
+          } catch (_err) {
+            resolve(false);
+          }
+        });
+      }
+
+      async function loadLinkImageBlobFromDb(linkId) {
+        if (!linkId) return null;
+        const db = await openMediaDb();
+        if (!db) return null;
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(IDB_STORE, "readonly");
+            const req = tx.objectStore(IDB_STORE).get(`${IDB_LINK_IMAGE_PREFIX}${linkId}`);
+            req.onsuccess = () => resolve(req.result || null);
+            req.onerror = () => resolve(null);
+          } catch (_err) {
+            resolve(null);
+          }
+        });
+      }
+
+      async function removeLinkImageBlobFromDb(linkId) {
+        if (!linkId) return;
+        const db = await openMediaDb();
+        if (!db) return;
+        try {
+          const tx = db.transaction(IDB_STORE, "readwrite");
+          tx.objectStore(IDB_STORE).delete(`${IDB_LINK_IMAGE_PREFIX}${linkId}`);
+        } catch (_err) {}
+      }
+
+      // IndexedDB para imagem de fundo de cada tema
+      async function saveThemeWallpaperBlobToDb(themeId, file) {
+        if (!themeId || !file) return false;
+        const db = await openMediaDb();
+        if (!db) return false;
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(IDB_STORE, "readwrite");
+            tx.objectStore(IDB_STORE).put(file, `${IDB_THEME_BG_PREFIX}${themeId}`);
+            tx.oncomplete = () => resolve(true);
+            tx.onerror = () => resolve(false);
+          } catch (_err) {
+            resolve(false);
+          }
+        });
+      }
+
+      async function loadThemeWallpaperBlobFromDb(themeId) {
+        if (!themeId) return null;
+        const db = await openMediaDb();
+        if (!db) return null;
+        return new Promise((resolve) => {
+          try {
+            const tx = db.transaction(IDB_STORE, "readonly");
+            const req = tx.objectStore(IDB_STORE).get(`${IDB_THEME_BG_PREFIX}${themeId}`);
+            req.onsuccess = () => resolve(req.result || null);
+            req.onerror = () => resolve(null);
+          } catch (_err) {
+            resolve(null);
+          }
+        });
+      }
+
+      async function removeThemeWallpaperBlobFromDb(themeId) {
+        if (!themeId) return;
+        const db = await openMediaDb();
+        if (!db) return;
+        try {
+          const tx = db.transaction(IDB_STORE, "readwrite");
+          tx.objectStore(IDB_STORE).delete(`${IDB_THEME_BG_PREFIX}${themeId}`);
+        } catch (_err) {}
+      }
+
+      // Lê configuração embutida no HTML exportado
+      function readEmbeddedConfig() {
+        try {
+          const tag = document.getElementById("embeddedSiteConfig");
+          if (!tag || !tag.textContent) return null;
+          const data = JSON.parse(tag.textContent);
+          return data && typeof data === "object" ? data : null;
+        } catch (_err) {
+          return null;
+        }
+      }
+
+      const embeddedConfig = readEmbeddedConfig();
+
+      function loadInitialState() {
+        const baseProfile =
+          embeddedConfig && embeddedConfig.profile
+            ? {
+                displayName: embeddedConfig.profile.displayName || DEFAULT_PROFILE.displayName,
+                bio: typeof embeddedConfig.profile.bio === "string" ? embeddedConfig.profile.bio : DEFAULT_PROFILE.bio,
+              }
+            : { ...DEFAULT_PROFILE };
+
+        const baseLinks =
+          embeddedConfig && Array.isArray(embeddedConfig.links)
+            ? embeddedConfig.links.map((item) => ({ ...item }))
+            : DEFAULT_LINKS.map((item) => ({ ...item }));
+
+        const fallback = {
+          profile: baseProfile,
+          links: baseLinks,
+          soundEnabled:
+            embeddedConfig && typeof embeddedConfig.soundEnabled === "boolean"
+              ? embeddedConfig.soundEnabled
+              : true,
+          volume:
+            embeddedConfig && typeof embeddedConfig.volume === "number"
+              ? Math.min(100, Math.max(0, Math.round(embeddedConfig.volume)))
+              : 65,
+          appearance:
+            embeddedConfig && embeddedConfig.appearance && typeof embeddedConfig.appearance === "object"
+              ? {
+                  ...DEFAULT_APPEARANCE,
+                  ...embeddedConfig.appearance,
+                }
+              : { ...DEFAULT_APPEARANCE },
+        };
+
+        const raw = safeStorageGet(STORAGE_STATE_KEY);
+        if (!raw) return fallback;
+
+        try {
+          const parsed = JSON.parse(raw);
+          if (!parsed || typeof parsed !== "object") return fallback;
+          return {
+            profile: {
+              displayName:
+                parsed.profile && typeof parsed.profile.displayName === "string" && parsed.profile.displayName.trim()
+                  ? parsed.profile.displayName.trim()
+                  : fallback.profile.displayName,
+              bio:
+                parsed.profile && typeof parsed.profile.bio === "string"
+                  ? parsed.profile.bio
+                  : fallback.profile.bio,
+              note:
+                parsed.profile && typeof parsed.profile.note === "string"
+                  ? parsed.profile.note
+                  : fallback.profile.note,
+            },
+            links: Array.isArray(parsed.links)
+              ? parsed.links
+                  .filter((item) => item && typeof item.title === "string" && typeof item.url === "string")
+                  .map((item, idx) => ({
+                    id: item.id || `lnk_${Date.now()}_${idx}`,
+                    title: item.title.trim(),
+                    url: item.url.trim(),
+                    tag: typeof item.tag === "string" && item.tag.trim() ? item.tag.trim() : "Geral",
+                    pinned: Boolean(item.pinned),
+                    imageUrl: typeof item.imageUrl === "string" ? item.imageUrl.trim() : "",
+                    hasLocalImage: Boolean(item.hasLocalImage),
+                  }))
+              : fallback.links,
+            soundEnabled: typeof parsed.soundEnabled === "boolean" ? parsed.soundEnabled : fallback.soundEnabled,
+            volume:
+              typeof parsed.volume === "number"
+                ? Math.min(100, Math.max(0, Math.round(parsed.volume)))
+                : fallback.volume,
+            appearance:
+              parsed.appearance && typeof parsed.appearance === "object"
+                ? {
+                    ...DEFAULT_APPEARANCE,
+                    ...fallback.appearance,
+                    ...parsed.appearance,
+                  }
+                : fallback.appearance,
+          };
+        } catch (_err) {
+          return fallback;
+        }
+      }
+
+      const state = loadInitialState();
+      let activeTagFilter = "Todos";
+      let searchQuery = "";
+      let editingLinkId = null;
+      let renderGeneration = 0;
+      let wallpaperGeneration = 0;
+      const linkImageObjectUrls = new Map();
+      const themeWallpaperObjectUrls = new Map();
+      let activeObjectUrl = null;
+      let currentVideoUrl = "";
+      let currentVideoFile = null;
+      let hasVideoSource = false;
+      let hasUnsavedChanges = false;
+      let lastSavedAtLabel = "";
+      let toastTimer = null;
+      let particleAnimFrameId = null;
+      let themeParticles = [];
+      let discoStaticDots = [];
+
+      // Referências do DOM
+      const els = {
+        retroSunWrap: document.getElementById("retroSunWrap"),
+        retroGridWrap: document.getElementById("retroGridWrap"),
+        discoFloorOverlay: document.getElementById("discoFloorOverlay"),
+        videoStage: document.getElementById("videoStage"),
+        bgVideo: document.getElementById("bgVideo"),
+        toastBanner: document.getElementById("toastBanner"),
+
+        saveAllBtn: document.getElementById("saveAllBtn"),
+        footerSaveAllBtn: document.getElementById("footerSaveAllBtn"),
+        saveStatusText: document.getElementById("saveStatusText"),
+
+        displayNameText: document.getElementById("displayNameText"),
+        displayBioText: document.getElementById("displayBioText"),
+        toggleEditProfileBtn: document.getElementById("toggleEditProfileBtn"),
+        resetProfileBtn: document.getElementById("resetProfileBtn"),
+        profileEditorForm: document.getElementById("profileEditorForm"),
+        profileNameInput: document.getElementById("profileNameInput"),
+        profileBioInput: document.getElementById("profileBioInput"),
+        cancelProfileEditBtn: document.getElementById("cancelProfileEditBtn"),
+
+        topSoundBtn: document.getElementById("topSoundBtn"),
+        toggleSoundBtn: document.getElementById("toggleSoundBtn"),
+        toggleVideoPlayBtn: document.getElementById("toggleVideoPlayBtn"),
+        removeVideoBtn: document.getElementById("removeVideoBtn"),
+        volumeSlider: document.getElementById("volumeSlider"),
+        volumeValueText: document.getElementById("volumeValueText"),
+        mediaStatusBadge: document.getElementById("mediaStatusBadge"),
+        autoplayNotice: document.getElementById("autoplayNotice"),
+        unmuteQuickBtn: document.getElementById("unmuteQuickBtn"),
+
+        searchInput: document.getElementById("searchInput"),
+        tagTabs: document.getElementById("tagTabs"),
+        linksList: document.getElementById("linksList"),
+        emptyState: document.getElementById("emptyState"),
+        emptyAddBtn: document.getElementById("emptyAddBtn"),
+        resetFiltersBtn: document.getElementById("resetFiltersBtn"),
+        quickNoteTextarea: document.getElementById("quickNoteTextarea"),
+        copyNoteBtn: document.getElementById("copyNoteBtn"),
+        clearNoteBtn: document.getElementById("clearNoteBtn"),
+
+        openAddModalBtn: document.getElementById("openAddModalBtn"),
+        addLinkModal: document.getElementById("addLinkModal"),
+        addLinkModalTitle: document.getElementById("addLinkModalTitle"),
+        closeAddModalBtn: document.getElementById("closeAddModalBtn"),
+        cancelAddLinkBtn: document.getElementById("cancelAddLinkBtn"),
+        addLinkForm: document.getElementById("addLinkForm"),
+        linkTitleInput: document.getElementById("linkTitleInput"),
+        linkUrlInput: document.getElementById("linkUrlInput"),
+        linkTagInput: document.getElementById("linkTagInput"),
+        linkImageFileInput: document.getElementById("linkImageFileInput"),
+        linkImageUrlInput: document.getElementById("linkImageUrlInput"),
+        linkImageError: document.getElementById("linkImageError"),
+        editLinkImageControls: document.getElementById("editLinkImageControls"),
+        removeLinkImageInput: document.getElementById("removeLinkImageInput"),
+        linkPinnedInput: document.getElementById("linkPinnedInput"),
+        linkUrlError: document.getElementById("linkUrlError"),
+
+        openVideoModalBtn: document.getElementById("openVideoModalBtn"),
+        videoModal: document.getElementById("videoModal"),
+        closeVideoModalBtn: document.getElementById("closeVideoModalBtn"),
+        cancelVideoModalBtn: document.getElementById("cancelVideoModalBtn"),
+        videoForm: document.getElementById("videoForm"),
+        videoFileInput: document.getElementById("videoFileInput"),
+        videoUrlInput: document.getElementById("videoUrlInput"),
+        videoError: document.getElementById("videoError"),
+
+        openAppearanceBtn: document.getElementById("openAppearanceBtn"),
+        appearanceModal: document.getElementById("appearanceModal"),
+        closeAppearanceModalBtn: document.getElementById("closeAppearanceModalBtn"),
+        doneAppearanceBtn: document.getElementById("doneAppearanceBtn"),
+        resetAppearanceBtn: document.getElementById("resetAppearanceBtn"),
+        themeGrid: document.getElementById("themeGrid"),
+        effectGrid: document.getElementById("effectGrid"),
+        particlesEnabledInput: document.getElementById("particlesEnabledInput"),
+        toggleParticlesBtn: document.getElementById("toggleParticlesBtn"),
+        colorblindModeInput: document.getElementById("colorblindModeInput"),
+        toggleColorblindBtn: document.getElementById("toggleColorblindBtn"),
+        epilepsyWarningEnabledInput: document.getElementById("epilepsyWarningEnabledInput"),
+        toggleEpilepsyNoticeBtn: document.getElementById("toggleEpilepsyNoticeBtn"),
+        epilepsyNoticeBanner: document.getElementById("epilepsyNoticeBanner"),
+        pauseVisualsFromNoticeBtn: document.getElementById("pauseVisualsFromNoticeBtn"),
+        dismissEpilepsyNoticeBtn: document.getElementById("dismissEpilepsyNoticeBtn"),
+        themeBgFileInput: document.getElementById("themeBgFileInput"),
+        themeBgUrlInput: document.getElementById("themeBgUrlInput"),
+        themeBgRefHint: document.getElementById("themeBgRefHint"),
+        themeBgError: document.getElementById("themeBgError"),
+        themeBgStatusText: document.getElementById("themeBgStatusText"),
+        applyThemeBgUrlBtn: document.getElementById("applyThemeBgUrlBtn"),
+        clearThemeBgBtn: document.getElementById("clearThemeBgBtn"),
+        textFontFamilySelect: document.getElementById("textFontFamilySelect"),
+        letterSpacingRange: document.getElementById("letterSpacingRange"),
+        letterSpacingValueText: document.getElementById("letterSpacingValueText"),
+        customTextColorEnabledInput: document.getElementById("customTextColorEnabledInput"),
+        customTextColorInput: document.getElementById("customTextColorInput"),
+        customOutlineEnabledInput: document.getElementById("customOutlineEnabledInput"),
+        customOutlineColorInput: document.getElementById("customOutlineColorInput"),
+        customShadowEnabledInput: document.getElementById("customShadowEnabledInput"),
+        customShadowColorInput: document.getElementById("customShadowColorInput"),
+        customGlowEnabledInput: document.getElementById("customGlowEnabledInput"),
+        customGlowColorInput: document.getElementById("customGlowColorInput"),
+        customUppercaseInput: document.getElementById("customUppercaseInput"),
+        applyEffectToLinksInput: document.getElementById("applyEffectToLinksInput"),
+        themeDefaultArtLayer: document.getElementById("themeDefaultArtLayer"),
+        themeParticlesCanvas: document.getElementById("themeParticlesCanvas"),
+      };
+
+      function bindElementEvent(el, eventName, handler) {
+        if (el && typeof el.addEventListener === "function") {
+          el.addEventListener(eventName, handler);
+        }
+      }
+
+      function showToast(message) {
+        if (!els.toastBanner) return;
+        els.toastBanner.textContent = message;
+        els.toastBanner.classList.add("is-visible");
+        window.clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(() => {
+          els.toastBanner.classList.remove("is-visible");
+        }, 3200);
+      }
+
+      function detectAndApplyDeviceLayout() {
+        const isMobile =
+          window.innerWidth <= 768 ||
+          /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent || "");
+        document.body.classList.toggle("device-mobile", isMobile);
+        document.body.classList.toggle("device-desktop", !isMobile);
+      }
+
+      function updateSaveIndicator() {
+        if (!els.saveAllBtn || !els.saveStatusText) return;
+        if (hasUnsavedChanges) {
+          els.saveAllBtn.textContent = "Salvar tudo •";
+          els.saveStatusText.textContent = "Alterações pendentes — clique em Salvar tudo";
+        } else {
+          els.saveAllBtn.textContent = "Salvar tudo";
+          els.saveStatusText.textContent = lastSavedAtLabel
+            ? `Salvo às ${lastSavedAtLabel}`
+            : "SYNTH//HUB • Pronto";
+        }
+      }
+
+      function persistState() {
+        const ok = safeStorageSet(STORAGE_STATE_KEY, JSON.stringify(state));
+        if (ok) {
+          hasUnsavedChanges = false;
+          const now = new Date();
+          lastSavedAtLabel = now.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+        } else {
+          hasUnsavedChanges = true;
+        }
+        updateSaveIndicator();
+      }
+
+      async function saveAllData(notifyUser) {
+        persistState();
+        if (currentVideoUrl) {
+          safeStorageSet(STORAGE_VIDEO_URL_KEY, currentVideoUrl);
+          await removeVideoBlobFromDb();
+        } else if (currentVideoFile) {
+          safeStorageRemove(STORAGE_VIDEO_URL_KEY);
+          await saveVideoBlobToDb(currentVideoFile);
+        }
+        hasUnsavedChanges = false;
+        const now = new Date();
+        lastSavedAtLabel = now.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+        updateSaveIndicator();
+        if (notifyUser) {
+          showToast("Tudo salvo no navegador!");
+        }
+      }
+
+      function setProfileEditorOpen(open) {
+        els.profileEditorForm.classList.toggle("is-open", Boolean(open));
+        if (open) {
+          els.profileNameInput.value = state.profile.displayName;
+          els.profileBioInput.value = state.profile.bio;
+        }
+      }
+
+      function moveLinkByOffset(id, offset) {
+        const index = state.links.findIndex((item) => item.id === id);
+        if (index < 0) return;
+        const targetIndex = index + offset;
+        if (targetIndex < 0 || targetIndex >= state.links.length) return;
+        const copy = [...state.links];
+        const [moved] = copy.splice(index, 1);
+        copy.splice(targetIndex, 0, moved);
+        state.links = copy;
+        persistState();
+        renderLinks();
+      }
+
+      function clearCachedLinkImageUrl(linkId) {
+        if (!linkId) return;
+        const existing = linkImageObjectUrls.get(linkId);
+        if (existing) {
+          try {
+            URL.revokeObjectURL(existing);
+          } catch (_err) {}
+          linkImageObjectUrls.delete(linkId);
+        }
+      }
+
+      async function resolveLinkImageSrc(item) {
+        if (!item) return "";
+        if (item.hasLocalImage && item.id) {
+          let cached = linkImageObjectUrls.get(item.id);
+          if (!cached) {
+            const blob = await loadLinkImageBlobFromDb(item.id);
+            if (blob) {
+              cached = URL.createObjectURL(blob);
+              linkImageObjectUrls.set(item.id, cached);
+            }
+          }
+          if (cached) return cached;
+        }
+        if (item.imageUrl) {
+          const check = normalizeUserUrl(item.imageUrl);
+          if (check.ok) return check.url;
+        }
+        return "";
+      }
+
+      function syncMediaUI() {
+        const vol = Math.min(100, Math.max(0, Number(state.volume) || 0));
+        if (els.volumeSlider) els.volumeSlider.value = String(vol);
+        if (els.volumeValueText) els.volumeValueText.textContent = `${vol}%`;
+
+        const soundLabel = state.soundEnabled ? "Som: Ligado" : "Som: Mudo";
+        if (els.topSoundBtn) els.topSoundBtn.textContent = soundLabel;
+        if (els.toggleSoundBtn) els.toggleSoundBtn.textContent = soundLabel;
+
+        const isPaused = !els.bgVideo || els.bgVideo.paused;
+        if (els.toggleVideoPlayBtn) {
+          els.toggleVideoPlayBtn.disabled = !hasVideoSource;
+          els.toggleVideoPlayBtn.textContent = !hasVideoSource
+            ? "Pausar vídeo"
+            : isPaused
+              ? "Tocar vídeo"
+              : "Pausar vídeo";
+        }
+        if (els.removeVideoBtn) {
+          els.removeVideoBtn.disabled = !hasVideoSource;
+        }
+        if (els.mediaStatusBadge) {
+          if (!hasVideoSource) {
+            els.mediaStatusBadge.textContent = "Sem vídeo ativo";
+          } else {
+            els.mediaStatusBadge.textContent = isPaused ? "Vídeo pausado" : "Vídeo tocando";
+          }
+        }
+        document.body.classList.toggle("has-video-playing", Boolean(hasVideoSource && !isPaused));
+      }
+
+      async function startBackgroundVideo(src, options) {
+        const opts = options || {};
+        if (!els.bgVideo || !src) return;
+
+        const maxDurationSec = 40 * 60;
+        const probeTarget = opts.file || src;
+        const durationSec = await inspectVideoDurationSeconds(probeTarget);
+        if (durationSec > maxDurationSec) {
+          showToast("O vídeo passa de 40 minutos; escolha um vídeo de até 40 min.");
+          return;
+        }
+
+        if (activeObjectUrl && activeObjectUrl !== opts.objectUrl) {
+          try {
+            URL.revokeObjectURL(activeObjectUrl);
+          } catch (_err) {}
+          activeObjectUrl = null;
+        }
+        if (opts.objectUrl) {
+          activeObjectUrl = opts.objectUrl;
+        }
+
+        currentVideoUrl = opts.rawUrl ? String(opts.rawUrl) : "";
+        currentVideoFile = opts.file || null;
+        hasVideoSource = true;
+
+        if (opts.persistUrl && currentVideoUrl) {
+          safeStorageSet(STORAGE_VIDEO_URL_KEY, currentVideoUrl);
+          await removeVideoBlobFromDb();
+        } else if (opts.persistFile && currentVideoFile) {
+          safeStorageRemove(STORAGE_VIDEO_URL_KEY);
+          await saveVideoBlobToDb(currentVideoFile);
+        }
+
+        if (els.videoStage) {
+          els.videoStage.classList.add("is-active");
+        }
+
+        els.bgVideo.preload = "auto";
+        els.bgVideo.disableRemotePlayback = false;
+        els.bgVideo.src = src;
+        els.bgVideo.volume = Math.min(1, Math.max(0, (Number(state.volume) || 65) / 100));
+        els.bgVideo.muted = !state.soundEnabled;
+
+        try {
+          await els.bgVideo.play();
+          if (els.autoplayNotice) els.autoplayNotice.classList.remove("is-visible");
+        } catch (_playErr) {
+          if (state.soundEnabled) {
+            try {
+              els.bgVideo.muted = true;
+              await els.bgVideo.play();
+              if (els.autoplayNotice) els.autoplayNotice.classList.add("is-visible");
+            } catch (_mutedErr) {}
+          }
+        }
+
+        syncMediaUI();
+      }
+
+      async function clearBackgroundVideo() {
+        hasVideoSource = false;
+        currentVideoUrl = "";
+        currentVideoFile = null;
+
+        if (els.bgVideo) {
+          try {
+            els.bgVideo.pause();
+            els.bgVideo.removeAttribute("src");
+            els.bgVideo.load();
+          } catch (_err) {}
+        }
+        if (els.videoStage) {
+          els.videoStage.classList.remove("is-active");
+        }
+        if (els.autoplayNotice) {
+          els.autoplayNotice.classList.remove("is-visible");
+        }
+        if (activeObjectUrl) {
+          try {
+            URL.revokeObjectURL(activeObjectUrl);
+          } catch (_err) {}
+          activeObjectUrl = null;
+        }
+
+        safeStorageRemove(STORAGE_VIDEO_URL_KEY);
+        await removeVideoBlobFromDb();
+        syncMediaUI();
+        showToast("Vídeo de fundo removido.");
+      }
+
+      function renderLinks() {
+        if (!els.linksList) return;
+        renderGeneration += 1;
+        const currentGen = renderGeneration;
+
+        const q = (searchQuery || "").trim().toLowerCase();
+        const filtered = state.links.filter((item) => {
+          const itemTag = (item.tag || "Geral").trim();
+          const matchesTag = activeTagFilter === "Todos" || itemTag === activeTagFilter;
+          const matchesQuery =
+            !q ||
+            (item.title || "").toLowerCase().includes(q) ||
+            (item.url || "").toLowerCase().includes(q) ||
+            itemTag.toLowerCase().includes(q);
+          return matchesTag && matchesQuery;
+        });
+
+        const sorted = [...filtered].sort((a, b) => {
+          if (Boolean(a.pinned) === Boolean(b.pinned)) return 0;
+          return a.pinned ? -1 : 1;
+        });
+
+        els.linksList.innerHTML = "";
+
+        if (els.emptyState) {
+          els.emptyState.classList.toggle("is-visible", sorted.length === 0);
+        }
+
+        sorted.forEach((item) => {
+          const realIndex = state.links.findIndex((x) => x.id === item.id);
+          const card = document.createElement("article");
+          card.className = "link-card" + (item.pinned ? " is-pinned" : "");
+
+          const mainAnchor = document.createElement("a");
+          mainAnchor.className = "link-main";
+          const urlCheck = normalizeUserUrl(item.url);
+          mainAnchor.href = urlCheck.ok ? urlCheck.url : "#";
+          mainAnchor.target = "_blank";
+          mainAnchor.rel = "noopener noreferrer";
+
+          const badge = document.createElement("div");
+          badge.className = "link-icon-badge";
+          const initial = ((item.title || "?").trim().charAt(0) || "?").toUpperCase();
+          badge.textContent = initial;
+
+          const textWrap = document.createElement("div");
+          textWrap.className = "link-text-wrap";
+
+          const titleRow = document.createElement("div");
+          titleRow.className = "link-title-row";
+
+          const titleSpan = document.createElement("span");
+          titleSpan.className = "link-title";
+          titleSpan.textContent = item.title || "Link";
+          titleRow.appendChild(titleSpan);
+
+          if (item.pinned) {
+            const pinPill = document.createElement("span");
+            pinPill.className = "pin-pill";
+            pinPill.textContent = "Fixado";
+            titleRow.appendChild(pinPill);
+          }
+
+          if (item.tag) {
+            const tagPill = document.createElement("span");
+            tagPill.className = "tag-pill";
+            tagPill.textContent = item.tag;
+            titleRow.appendChild(tagPill);
+          }
+
+          const urlPreview = document.createElement("div");
+          urlPreview.className = "link-url-preview";
+          urlPreview.textContent = urlCheck.ok ? urlCheck.url : item.url || "";
+
+          textWrap.appendChild(titleRow);
+          textWrap.appendChild(urlPreview);
+
+          mainAnchor.appendChild(badge);
+          mainAnchor.appendChild(textWrap);
+
+          const actions = document.createElement("div");
+          actions.className = "link-actions";
+
+          const upBtn = document.createElement("button");
+          upBtn.type = "button";
+          upBtn.className = "icon-btn";
+          upBtn.title = "Subir";
+          upBtn.setAttribute("aria-label", "Mover link para cima");
+          upBtn.textContent = "↑";
+          upBtn.disabled = realIndex <= 0;
+          upBtn.addEventListener("click", () => moveLinkByOffset(item.id, -1));
+
+          const downBtn = document.createElement("button");
+          downBtn.type = "button";
+          downBtn.className = "icon-btn";
+          downBtn.title = "Descer";
+          downBtn.setAttribute("aria-label", "Mover link para baixo");
+          downBtn.textContent = "↓";
+          downBtn.disabled = realIndex < 0 || realIndex >= state.links.length - 1;
+          downBtn.addEventListener("click", () => moveLinkByOffset(item.id, 1));
+
+          const pinBtn = document.createElement("button");
+          pinBtn.type = "button";
+          pinBtn.className = "icon-btn" + (item.pinned ? " is-pinned" : "");
+          pinBtn.title = item.pinned ? "Desafixar" : "Fixar no topo";
+          pinBtn.setAttribute("aria-label", "Fixar ou desafixar link");
+          pinBtn.textContent = "★";
+          pinBtn.addEventListener("click", () => {
+            item.pinned = !item.pinned;
+            persistState();
+            renderLinks();
+          });
+
+          const copyBtn = document.createElement("button");
+          copyBtn.type = "button";
+          copyBtn.className = "icon-btn";
+          copyBtn.title = "Copiar link";
+          copyBtn.setAttribute("aria-label", "Copiar URL do link");
+          copyBtn.textContent = "⧉";
+          copyBtn.addEventListener("click", () => {
+            copyText(urlCheck.ok ? urlCheck.url : item.url, "Link copiado!");
+          });
+
+          const editBtn = document.createElement("button");
+          editBtn.type = "button";
+          editBtn.className = "icon-btn";
+          editBtn.title = "Editar link";
+          editBtn.setAttribute("aria-label", "Editar link");
+          editBtn.textContent = "✎";
+          editBtn.addEventListener("click", () => openEditModal(item));
+
+          const delBtn = document.createElement("button");
+          delBtn.type = "button";
+          delBtn.className = "icon-btn delete-btn";
+          delBtn.title = "Excluir link";
+          delBtn.setAttribute("aria-label", "Excluir link");
+          delBtn.textContent = "🗑";
+          delBtn.addEventListener("click", async () => {
+            state.links = state.links.filter((l) => l.id !== item.id);
+            clearCachedLinkImageUrl(item.id);
+            await removeLinkImageBlobFromDb(item.id);
+            persistState();
+            renderTagTabs();
+            renderLinks();
+            showToast("Link removido.");
+          });
+
+          actions.appendChild(upBtn);
+          actions.appendChild(downBtn);
+          actions.appendChild(pinBtn);
+          actions.appendChild(copyBtn);
+          actions.appendChild(editBtn);
+          actions.appendChild(delBtn);
+
+          card.appendChild(mainAnchor);
+          card.appendChild(actions);
+          els.linksList.appendChild(card);
+
+          resolveLinkImageSrc(item).then((imgSrc) => {
+            if (currentGen !== renderGeneration || !imgSrc) return;
+            const img = document.createElement("img");
+            img.src = imgSrc;
+            img.alt = item.title || "";
+            img.onerror = () => {
+              img.remove();
+            };
+            badge.textContent = "";
+            badge.appendChild(img);
+          });
+        });
+      }
+
+      function normalizeUserUrl(rawInput) {
+        const trimmed = String(rawInput || "").trim();
+        if (!trimmed) return { ok: false, url: "" };
+        if (/^(javascript|data|vbscript):/i.test(trimmed)) {
+          return { ok: false, url: "" };
+        }
+        const withProtocol = /^[a-zA-Z][a-zA-Z0-9+.-]*:\/\//.test(trimmed)
+          ? trimmed
+          : `https://${trimmed}`;
+        try {
+          const parsed = new URL(withProtocol);
+          if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
+            return { ok: false, url: "" };
+          }
+          if (!parsed.hostname || !parsed.hostname.includes(".")) {
+            return { ok: false, url: "" };
+          }
+          return { ok: true, url: parsed.href };
+        } catch (_err) {
+          return { ok: false, url: "" };
+        }
+      }
+
+      function normalizeVideoUrl(rawInput) {
+        return normalizeUserUrl(rawInput);
+      }
+
+      function copyText(text, successMsg) {
+        const value = String(text || "");
+        if (!value) return;
+        try {
+          const tempInput = document.createElement("textarea");
+          tempInput.value = value;
+          tempInput.setAttribute("readonly", "");
+          tempInput.style.position = "fixed";
+          tempInput.style.opacity = "0";
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          document.execCommand("copy");
+          document.body.removeChild(tempInput);
+          showToast(successMsg || "Copiado!");
+        } catch (_err) {
+          showToast("Não foi possível copiar automaticamente.");
+        }
+      }
+
+      function renderProfile() {
+        if (els.displayNameText) {
+          els.displayNameText.textContent = state.profile.displayName || DEFAULT_PROFILE.displayName;
+        }
+        if (els.displayBioText) {
+          els.displayBioText.textContent = state.profile.bio || "";
+          els.displayBioText.style.display = state.profile.bio ? "block" : "none";
+        }
+        if (els.quickNoteTextarea && els.quickNoteTextarea.value !== (state.profile.note || "")) {
+          els.quickNoteTextarea.value = state.profile.note || "";
+        }
+      }
+
+      function renderTagTabs() {
+        if (!els.tagTabs) return;
+        const uniqueTags = ["Todos"];
+        state.links.forEach((item) => {
+          const tag = (item.tag || "Geral").trim();
+          if (tag && !uniqueTags.includes(tag)) {
+            uniqueTags.push(tag);
+          }
+        });
+        if (!uniqueTags.includes(activeTagFilter)) {
+          activeTagFilter = "Todos";
+        }
+
+        els.tagTabs.innerHTML = "";
+        uniqueTags.forEach((tag) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "tag-chip" + (activeTagFilter === tag ? " is-active" : "");
+          btn.textContent = tag;
+          btn.setAttribute("role", "tab");
+          btn.setAttribute("aria-selected", String(activeTagFilter === tag));
+          btn.addEventListener("click", () => {
+            activeTagFilter = tag;
+            renderTagTabs();
+            renderLinks();
+          });
+          els.tagTabs.appendChild(btn);
+        });
+      }
+
+      function buildThemeDefaultSvgUrl(themeId) {
+        let svg = "";
+        switch (themeId) {
+          case "frutiger-aero":
+            svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="55%" stop-color="#0284c7"/><stop offset="100%" stop-color="#10b981"/></linearGradient></defs><rect width="1200" height="700" fill="url(#g1)"/><ellipse cx="600" cy="640" rx="760" ry="150" fill="#22c55e" opacity="0.65"/><circle cx="240" cy="210" r="90" fill="#ffffff" opacity="0.22"/><circle cx="940" cy="180" r="65" fill="#ffffff" opacity="0.18"/></svg>`;
+            break;
+          case "frutiger-eco":
+            svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fef9c3"/><stop offset="55%" stop-color="#86efac"/><stop offset="100%" stop-color="#16a34a"/></linearGradient></defs><rect width="1200" height="700" fill="url(#g2)"/><circle cx="980" cy="120" r="140" fill="#fef08a" opacity="0.65"/></svg>`;
+            break;
+          case "frutiger-aqua":
+            svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700"><defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a5f3fc"/><stop offset="50%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#0369a1"/></linearGradient></defs><rect width="1200" height="700" fill="url(#g3)"/><path d="M0 440 Q300 380 600 440 T1200 440 L1200 700 L0 700 Z" fill="#0284c7" opacity="0.45"/></svg>`;
+            break;
+          case "dreamcore":
+            svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700"><defs><linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#bae6fd"/><stop offset="52%" stop-color="#ddd6fe"/><stop offset="100%" stop-color="#fbcfe8"/></linearGradient></defs><rect width="1200" height="700" fill="url(#g4)"/><circle cx="600" cy="240" r="110" fill="#fef08a" opacity="0.55"/></svg>`;
+            break;
+          default:
+            return "";
+        }
+        return `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
+      }
+
+      function rebuildThemeParticles(themeId) {
+        const canvas = els.themeParticlesCanvas;
+        if (!canvas) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = Math.max(320, window.innerWidth || document.documentElement.clientWidth || 800);
+        const h = Math.max(240, window.innerHeight || document.documentElement.clientHeight || 600);
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+        const ctx = canvas.getContext("2d");
+        if (ctx) {
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        themeParticles = [];
+        discoStaticDots = [];
+        if (ctx) ctx.clearRect(0, 0, w, h);
+
+        if (themeId === "disco-70s") {
+          // Partículas quadradas e retangulares caindo do céu exclusivas do tema disco-70s
+          const fallingCount = 34;
+          themeParticles = Array.from({ length: fallingCount }, () => {
+            const isRect = Math.random() < 0.55;
+            const baseSize = 4 + Math.random() * 6;
+            return {
+              x: Math.random() * w,
+              y: Math.random() * h,
+              width: baseSize,
+              height: isRect ? baseSize * (1.45 + Math.random() * 0.9) : baseSize,
+              vx: (Math.random() - 0.5) * 0.85,
+              vy: 1.15 + Math.random() * 2.1,
+              baseAlpha: 0.45 + Math.random() * 0.5,
+              blinkSpeed: Math.random() < 0.5 ? 0.08 + Math.random() * 0.1 : 0.015 + Math.random() * 0.025,
+              blinkPhase: Math.random() * Math.PI * 2,
+              isGold: Math.random() < 0.65,
+              kind: "disco-fall",
+            };
+          });
+
+          // Partículas redondas estáticas com brilho variando
+          const staticCount = 26;
+          discoStaticDots = Array.from({ length: staticCount }, () => {
+            const heavyBlink = Math.random() < 0.48;
+            return {
+              x: Math.random() * w,
+              y: Math.random() * h,
+              radius: 2 + Math.random() * 3.6,
+              minAlpha: heavyBlink ? 0.14 : 0.42,
+              maxAlpha: heavyBlink ? 0.98 : 0.85,
+              blinkSpeed: heavyBlink ? 0.09 + Math.random() * 0.11 : 0.012 + Math.random() * 0.022,
+              phase: Math.random() * Math.PI * 2,
+              isGold: Math.random() < 0.55,
+            };
+          });
+          return;
+        }
+
+        // Partículas suaves para os demais temas quando o usuário reativa
+        const ambientCount = 22;
+        themeParticles = Array.from({ length: ambientCount }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          width: 4 + Math.random() * 4,
+          height: 4 + Math.random() * 4,
+          vx: (Math.random() - 0.5) * 0.45,
+          vy: -(0.35 + Math.random() * 0.75),
+          baseAlpha: 0.35 + Math.random() * 0.4,
+          blinkSpeed: 0.02 + Math.random() * 0.03,
+          blinkPhase: Math.random() * Math.PI * 2,
+          isGold: themeId === "frutiger-eco" || themeId === "dreamcore",
+          kind: "ambient",
+        }));
+      }
+
+      function tickThemeParticles() {
+        particleAnimFrameId = null;
+        const app = state.appearance || DEFAULT_APPEARANCE;
+        const themeId = app.theme || "retrowave";
+        if (app.particlesEnabled === false || document.hidden) return;
+
+        const canvas = els.themeParticlesCanvas;
+        if (!canvas) return;
+        const ctx = canvas.getContext("2d");
+        if (!ctx) return;
+
+        const w = Math.max(320, window.innerWidth || document.documentElement.clientWidth || 800);
+        const h = Math.max(240, window.innerHeight || document.documentElement.clientHeight || 600);
+
+        ctx.clearRect(0, 0, w, h);
+
+        if (themeId === "disco-70s") {
+          discoStaticDots.forEach((dot) => {
+            dot.phase += dot.blinkSpeed;
+            const wave = (Math.sin(dot.phase) + 1) * 0.5;
+            const alpha = dot.minAlpha + (dot.maxAlpha - dot.minAlpha) * wave;
+            ctx.save();
+            ctx.globalAlpha = Math.max(0.08, Math.min(1, alpha));
+            ctx.shadowBlur = 8;
+            ctx.shadowColor = dot.isGold ? "#ffd700" : "#ff6ec7";
+            ctx.fillStyle = dot.isGold ? "#fff3a1" : "#ffd6f0";
+            ctx.beginPath();
+            ctx.arc(dot.x, dot.y, dot.radius, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          });
+        }
+
+        themeParticles.forEach((p) => {
+          p.blinkPhase += p.blinkSpeed;
+          const pulse = 0.6 + 0.4 * Math.sin(p.blinkPhase);
+          const alpha = Math.max(0.15, Math.min(1, p.baseAlpha * pulse));
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          if (p.kind === "disco-fall") {
+            ctx.shadowBlur = 7;
+            ctx.shadowColor = p.isGold ? "#ffd700" : "#ff2a85";
+            ctx.fillStyle = p.isGold ? "#ffe66d" : "#ff85c0";
+            ctx.fillRect(p.x, p.y, p.width, p.height);
+          } else {
+            ctx.shadowBlur = 6;
+            ctx.shadowColor = p.isGold ? "#fef08a" : "#00f5d4";
+            ctx.fillStyle = p.isGold ? "#fef9c3" : "#99f6e4";
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.width * 0.55, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.restore();
+
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.vy >= 0 && p.y > h + 24) {
+            p.y = -20;
+            p.x = Math.random() * w;
+          } else if (p.vy < 0 && p.y < -24) {
+            p.y = h + 20;
+            p.x = Math.random() * w;
+          }
+          if (p.x < -20) p.x = w + 16;
+          if (p.x > w + 20) p.x = -16;
+        });
+
+        particleAnimFrameId = window.requestAnimationFrame(tickThemeParticles);
+      }
+
+      function startThemeParticlesLoop() {
+        const themeId = (state.appearance && state.appearance.theme) || "retrowave";
+        rebuildThemeParticles(themeId);
+        if (!particleAnimFrameId && state.appearance && state.appearance.particlesEnabled !== false) {
+          particleAnimFrameId = window.requestAnimationFrame(tickThemeParticles);
+        }
+      }
+
+      async function hydrateThemeWallpaper(themeId) {
+        wallpaperGeneration += 1;
+        const gen = wallpaperGeneration;
+        const root = document.documentElement;
+        const body = document.body;
+
+        const customUrl =
+          state.appearance &&
+          state.appearance.themeWallpapers &&
+          typeof state.appearance.themeWallpapers[themeId] === "string"
+            ? state.appearance.themeWallpapers[themeId].trim()
+            : "";
+
+        if (customUrl) {
+          const check = normalizeUserUrl(customUrl);
+          if (check.ok && gen === wallpaperGeneration) {
+            root.style.setProperty("--theme-bg-image", `url("${check.url}")`);
+            body.classList.add("has-theme-wallpaper");
+            return;
+          }
+        }
+
+        let objUrl = themeWallpaperObjectUrls.get(themeId);
+        if (!objUrl) {
+          const blob = await loadThemeWallpaperBlobFromDb(themeId);
+          if (gen !== wallpaperGeneration) return;
+          if (blob) {
+            objUrl = URL.createObjectURL(blob);
+            themeWallpaperObjectUrls.set(themeId, objUrl);
+          }
+        }
+
+        if (gen !== wallpaperGeneration) return;
+
+        if (objUrl) {
+          root.style.setProperty("--theme-bg-image", `url("${objUrl}")`);
+          body.classList.add("has-theme-wallpaper");
+        } else {
+          root.style.setProperty("--theme-bg-image", "none");
+          body.classList.remove("has-theme-wallpaper");
+        }
+      }
+
+      async function applyAppearanceToDocument() {
+        const app = {
+          ...DEFAULT_APPEARANCE,
+          ...(state.appearance || {}),
+        };
+        state.appearance = app;
+
+        const themeId = THEME_CATALOG.some((t) => t.id === app.theme) ? app.theme : "retrowave";
+        const effectId = TEXT_EFFECT_CATALOG.some((e) => e.id === app.textEffect) ? app.textEffect : "none";
+
+        document.body.setAttribute("data-theme", themeId);
+        document.body.setAttribute("data-text-effect", effectId);
+
+        if (els.retroSunWrap) els.retroSunWrap.style.display = themeId === "retrowave" ? "block" : "none";
+        if (els.retroGridWrap) els.retroGridWrap.style.display = themeId === "retrowave" ? "block" : "none";
+
+        if (els.themeDefaultArtLayer) {
+          const artUrl = buildThemeDefaultSvgUrl(themeId);
+          els.themeDefaultArtLayer.style.backgroundImage = artUrl || "none";
+        }
+
+        const root = document.documentElement;
+        const fontValue =
+          app.fontFamily && app.fontFamily !== "theme" ? app.fontFamily : "var(--font-main)";
+        const spacingPx = Math.min(12, Math.max(0, Number(app.letterSpacing) || 0));
+
+        root.style.setProperty("--custom-font-family", fontValue);
+        root.style.setProperty("--custom-letter-spacing", `${spacingPx}px`);
+        root.style.setProperty("--custom-text-color", app.customColor || "#ffffff");
+        root.style.setProperty("--custom-outline-color", app.outlineColor || "#090314");
+        root.style.setProperty("--custom-shadow-color", app.shadowColor || "#000000");
+        root.style.setProperty("--custom-glow-color", app.glowColor || app.textAccentColor || "#ff2a85");
+        root.style.setProperty("--text-accent", app.glowColor || app.textAccentColor || "#ff2a85");
+
+        document.body.classList.toggle("custom-text-color-on", Boolean(app.customColorEnabled));
+        document.body.classList.toggle("custom-text-outline-on", Boolean(app.outlineEnabled));
+        document.body.classList.toggle("custom-text-shadow-on", Boolean(app.shadowEnabled));
+        document.body.classList.toggle("custom-text-glow-on", Boolean(app.glowEnabled));
+        document.body.classList.toggle("custom-text-uppercase", Boolean(app.uppercase));
+        document.body.classList.toggle("effect-apply-links", Boolean(app.applyEffectToLinks));
+        document.body.classList.toggle("colorblind-mode", Boolean(app.colorblindMode));
+
+        const particlesOn = app.particlesEnabled !== false;
+        if (els.themeParticlesCanvas) {
+          els.themeParticlesCanvas.style.display = particlesOn ? "block" : "none";
+        }
+        if (particlesOn) {
+          startThemeParticlesLoop();
+        } else {
+          if (particleAnimFrameId) {
+            window.cancelAnimationFrame(particleAnimFrameId);
+            particleAnimFrameId = null;
+          }
+          if (els.themeParticlesCanvas) {
+            const ctx = els.themeParticlesCanvas.getContext("2d");
+            if (ctx) ctx.clearRect(0, 0, els.themeParticlesCanvas.width, els.themeParticlesCanvas.height);
+          }
+        }
+
+        const savedBlob = await loadVideoBlobFromDb();
+        if (savedBlob) {
+          const objUrl = URL.createObjectURL(savedBlob);
+          await startBackgroundVideo(objUrl, {
+            objectUrl: objUrl,
+            file: savedBlob,
+            persistFile: false,
+            label: `Vídeo local: ${savedBlob.name || "salvo"}`,
+          });
+        }
+      }
+
+      async function initApp() {
+        detectAndApplyDeviceLayout();
+        renderProfile();
+        renderTagTabs();
+        renderLinks();
+        syncMediaUI();
+        updateSaveIndicator();
+
+        bindElementEvent(window, "resize", () => {
+          detectAndApplyDeviceLayout();
+          const themeId = (state.appearance && state.appearance.theme) || "retrowave";
+          if (state.appearance && state.appearance.particlesEnabled !== false) {
+            rebuildThemeParticles(themeId);
+          }
+        });
+
+        bindElementEvent(document, "visibilitychange", () => {
+          if (!document.hidden) {
+            const themeId = (state.appearance && state.appearance.theme) || "retrowave";
+            if (state.appearance && state.appearance.particlesEnabled !== false) {
+              startThemeParticlesLoop();
+            }
+          }
+        });
+
+        bindElementEvent(els.saveAllBtn, "click", () => saveAllData(true));
+        bindElementEvent(els.footerSaveAllBtn, "click", () => saveAllData(true));
+
+        bindElementEvent(els.toggleEditProfileBtn, "click", () => {
+          setProfileEditorOpen(!els.profileEditorForm.classList.contains("is-open"));
+        });
+        bindElementEvent(els.displayNameText, "click", () => setProfileEditorOpen(true));
+        bindElementEvent(els.displayBioText, "click", () => setProfileEditorOpen(true));
+        bindElementEvent(els.cancelProfileEditBtn, "click", () => setProfileEditorOpen(false));
+        bindElementEvent(els.profileEditorForm, "submit", (e) => {
+          e.preventDefault();
+          const nextName = (els.profileNameInput.value || "").trim() || DEFAULT_PROFILE.displayName;
+          const nextBio = (els.profileBioInput.value || "").trim();
+          state.profile = { displayName: nextName, bio: nextBio };
+          setProfileEditorOpen(false);
+          renderProfile();
+          persistState();
+          showToast("Perfil atualizado!");
+        });
+        bindElementEvent(els.resetProfileBtn, "click", () => {
+          const currentNote = state.profile.note || "";
+          state.profile = { ...DEFAULT_PROFILE, note: currentNote };
+          setProfileEditorOpen(false);
+          renderProfile();
+          persistState();
+          showToast("Perfil padrão restaurado.");
+        });
+
+        bindElementEvent(els.quickNoteTextarea, "input", () => {
+          state.profile.note = els.quickNoteTextarea.value || "";
+          persistState();
+        });
+
+        bindElementEvent(els.copyNoteBtn, "click", () => {
+          const noteText = (els.quickNoteTextarea ? els.quickNoteTextarea.value : state.profile.note || "").trim();
+          if (!noteText) {
+            showToast("Escreva um recado antes de copiar.");
+            return;
+          }
+          copyText(noteText, "Recado copiado!");
+        });
+
+        bindElementEvent(els.clearNoteBtn, "click", () => {
+          state.profile.note = "";
+          if (els.quickNoteTextarea) els.quickNoteTextarea.value = "";
+          persistState();
+          showToast("Recado apagado.");
+        });
+
+        const toggleSound = () => {
+          state.soundEnabled = !state.soundEnabled;
+          if (els.bgVideo) {
+            els.bgVideo.muted = !state.soundEnabled;
+          }
+          if (state.soundEnabled && els.autoplayNotice) {
+            els.autoplayNotice.classList.remove("is-visible");
+          }
+          persistState();
+          syncMediaUI();
+        };
+
+        bindElementEvent(els.topSoundBtn, "click", toggleSound);
+        bindElementEvent(els.toggleSoundBtn, "click", toggleSound);
+        bindElementEvent(els.unmuteQuickBtn, "click", async () => {
+          state.soundEnabled = true;
+          if (els.bgVideo) {
+            els.bgVideo.muted = false;
+            try {
+              await els.bgVideo.play();
+            } catch (_err) {}
+          }
+          if (els.autoplayNotice) els.autoplayNotice.classList.remove("is-visible");
+          persistState();
+          syncMediaUI();
+        });
+
+        bindElementEvent(els.volumeSlider, "input", () => {
+          const val = Math.min(100, Math.max(0, Number(els.volumeSlider.value) || 0));
+          state.volume = val;
+          if (els.bgVideo) {
+            els.bgVideo.volume = val / 100;
+          }
+          if (els.volumeValueText) els.volumeValueText.textContent = `${val}%`;
+          persistState();
+        });
+
+        bindElementEvent(els.toggleVideoPlayBtn, "click", async () => {
+          if (!els.bgVideo || !hasVideoSource) return;
+          if (els.bgVideo.paused) {
+            try {
+              await els.bgVideo.play();
+            } catch (_err) {}
+          } else {
+            els.bgVideo.pause();
+          }
+          syncMediaUI();
+        });
+
+        bindElementEvent(els.bgVideo, "play", syncMediaUI);
+        bindElementEvent(els.bgVideo, "pause", syncMediaUI);
+        bindElementEvent(els.removeVideoBtn, "click", clearBackgroundVideo);
+
+        bindElementEvent(els.searchInput, "input", () => {
+          searchQuery = els.searchInput.value || "";
+          renderLinks();
+        });
+
+        const resetFilters = () => {
+          searchQuery = "";
+          activeTagFilter = "Todos";
+          if (els.searchInput) els.searchInput.value = "";
+          renderTagTabs();
+          renderLinks();
+        };
+        bindElementEvent(els.resetFiltersBtn, "click", resetFilters);
+
+        const openAddModal = () => {
+          editingLinkId = null;
+          if (els.addLinkModalTitle) els.addLinkModalTitle.textContent = "Adicionar novo link";
+          if (els.addLinkForm) els.addLinkForm.reset();
+          if (els.editLinkImageControls) els.editLinkImageControls.style.display = "none";
+          if (els.linkUrlError) els.linkUrlError.classList.remove("is-visible");
+          if (els.linkImageError) els.linkImageError.classList.remove("is-visible");
+          if (els.addLinkModal) els.addLinkModal.classList.add("is-open");
+        };
+
+        const closeAddModal = () => {
+          if (els.addLinkModal) els.addLinkModal.classList.remove("is-open");
+          editingLinkId = null;
+        };
+
+        window.openEditModal = (item) => {
+          if (!item) return;
+          editingLinkId = item.id;
+          if (els.addLinkModalTitle) els.addLinkModalTitle.textContent = "Editar link";
+          if (els.linkTitleInput) els.linkTitleInput.value = item.title || "";
+          if (els.linkUrlInput) els.linkUrlInput.value = item.url || "";
+          if (els.linkTagInput) els.linkTagInput.value = item.tag || "";
+          if (els.linkImageFileInput) els.linkImageFileInput.value = "";
+          if (els.linkImageUrlInput) els.linkImageUrlInput.value = item.imageUrl || "";
+          if (els.removeLinkImageInput) els.removeLinkImageInput.checked = false;
+          if (els.editLinkImageControls) els.editLinkImageControls.style.display = "block";
+          if (els.linkPinnedInput) els.linkPinnedInput.checked = Boolean(item.pinned);
+          if (els.linkUrlError) els.linkUrlError.classList.remove("is-visible");
+          if (els.linkImageError) els.linkImageError.classList.remove("is-visible");
+          if (els.addLinkModal) els.addLinkModal.classList.add("is-open");
+        };
+
+        bindElementEvent(els.openAddModalBtn, "click", openAddModal);
+        bindElementEvent(els.emptyAddBtn, "click", openAddModal);
+        bindElementEvent(els.closeAddModalBtn, "click", closeAddModal);
+        bindElementEvent(els.cancelAddLinkBtn, "click", closeAddModal);
+
+        bindElementEvent(els.addLinkForm, "submit", async (e) => {
+          e.preventDefault();
+          const title = (els.linkTitleInput.value || "").trim();
+          const urlCheck = normalizeUserUrl(els.linkUrlInput.value);
+          if (!title || !urlCheck.ok) {
+            if (els.linkUrlError) els.linkUrlError.classList.add("is-visible");
+            return;
+          }
+          if (els.linkUrlError) els.linkUrlError.classList.remove("is-visible");
+
+          const rawImgUrl = (els.linkImageUrlInput.value || "").trim();
+          let cleanImgUrl = "";
+          if (rawImgUrl) {
+            const imgCheck = normalizeUserUrl(rawImgUrl);
+            if (!imgCheck.ok) {
+              if (els.linkImageError) els.linkImageError.classList.add("is-visible");
+              return;
+            }
+            cleanImgUrl = imgCheck.url;
+          }
+          if (els.linkImageError) els.linkImageError.classList.remove("is-visible");
+
+          const tag = (els.linkTagInput.value || "").trim() || "Geral";
+          const pinned = Boolean(els.linkPinnedInput && els.linkPinnedInput.checked);
+          const file =
+            els.linkImageFileInput && els.linkImageFileInput.files && els.linkImageFileInput.files[0]
+              ? els.linkImageFileInput.files[0]
+              : null;
+          const removeCustomImg = Boolean(els.removeLinkImageInput && els.removeLinkImageInput.checked);
+
+          if (editingLinkId) {
+            const target = state.links.find((x) => x.id === editingLinkId);
+            if (target) {
+              target.title = title;
+              target.url = urlCheck.url;
+              target.tag = tag;
+              target.pinned = pinned;
+              target.imageUrl = cleanImgUrl;
+              if (removeCustomImg) {
+                clearCachedLinkImageUrl(target.id);
+                await removeLinkImageBlobFromDb(target.id);
+                target.hasLocalImage = false;
+              } else if (file) {
+                await saveLinkImageBlobToDb(target.id, file);
+                clearCachedLinkImageUrl(target.id);
+                target.hasLocalImage = true;
+              }
+            }
+          } else {
+            const newId = `lnk_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
+            let hasLocalImage = false;
+            if (file) {
+              hasLocalImage = await saveLinkImageBlobToDb(newId, file);
+            }
+            state.links.push({
+              id: newId,
+              title,
+              url: urlCheck.url,
+              tag,
+              pinned,
+              imageUrl: cleanImgUrl,
+              hasLocalImage,
+            });
+          }
+
+          persistState();
+          renderTagTabs();
+          renderLinks();
+          closeAddModal();
+          showToast(editingLinkId ? "Link atualizado!" : "Link adicionado!");
+        });
+
+        const openVideoModal = () => {
+          if (els.videoForm) els.videoForm.reset();
+          if (els.videoError) els.videoError.classList.remove("is-visible");
+          if (els.videoModal) els.videoModal.classList.add("is-open");
+        };
+        const closeVideoModal = () => {
+          if (els.videoModal) els.videoModal.classList.remove("is-open");
+        };
+        bindElementEvent(els.openVideoModalBtn, "click", openVideoModal);
+        bindElementEvent(els.closeVideoModalBtn, "click", closeVideoModal);
+        bindElementEvent(els.cancelVideoModalBtn, "click", closeVideoModal);
+
+        bindElementEvent(els.videoForm, "submit", async (e) => {
+          e.preventDefault();
+          const file =
+            els.videoFileInput && els.videoFileInput.files && els.videoFileInput.files[0]
+              ? els.videoFileInput.files[0]
+              : null;
+          const rawUrl = (els.videoUrlInput.value || "").trim();
+
+          if (file) {
+            const objUrl = URL.createObjectURL(file);
+            await startBackgroundVideo(objUrl, {
+              objectUrl: objUrl,
+              file,
+              persistFile: true,
+            });
+            closeVideoModal();
+            showToast("Vídeo local aplicado!");
+            return;
+          }
+
+          const urlCheck = normalizeVideoUrl(rawUrl);
+          if (!urlCheck.ok) {
+            if (els.videoError) els.videoError.classList.add("is-visible");
+            return;
+          }
+          if (els.videoError) els.videoError.classList.remove("is-visible");
+          await startBackgroundVideo(urlCheck.url, {
+            rawUrl: urlCheck.url,
+            persistUrl: true,
+          });
+          closeVideoModal();
+          showToast("Vídeo de fundo aplicado!");
+        });
+
+        const renderAppearanceControls = () => {
+          const app = { ...DEFAULT_APPEARANCE, ...(state.appearance || {}) };
+          if (els.themeGrid) {
+            els.themeGrid.innerHTML = "";
+            THEME_CATALOG.forEach((theme) => {
+              const btn = document.createElement("button");
+              btn.type = "button";
+              btn.className = "theme-option-btn" + (app.theme === theme.id ? " is-selected" : "");
+              const swatch = document.createElement("div");
+              swatch.className = "theme-swatch-bar";
+              swatch.style.background = theme.swatch;
+              const nameEl = document.createElement("div");
+              nameEl.className = "theme-option-name";
+              nameEl.textContent = theme.name;
+              const descEl = document.createElement("div");
+              descEl.className = "theme-option-desc";
+              descEl.textContent = theme.desc;
+              btn.appendChild(swatch);
+              btn.appendChild(nameEl);
+              btn.appendChild(descEl);
+              btn.addEventListener("click", async () => {
+                state.appearance.theme = theme.id;
+                persistState();
+                await applyAppearanceToDocument();
+                renderAppearanceControls();
+              });
+              els.themeGrid.appendChild(btn);
+            });
+          }
+
+          if (els.particlesEnabledInput) els.particlesEnabledInput.checked = app.particlesEnabled !== false;
+          if (els.toggleParticlesBtn) {
+            els.toggleParticlesBtn.textContent =
+              app.particlesEnabled !== false ? "Partículas: Ligadas" : "Partículas: Pausadas";
+          }
+          if (els.colorblindModeInput) els.colorblindModeInput.checked = Boolean(app.colorblindMode);
+          if (els.toggleColorblindBtn) {
+            els.toggleColorblindBtn.textContent = app.colorblindMode ? "Daltônico: Ligado" : "Daltônico: Desligado";
+          }
+          if (els.epilepsyWarningEnabledInput) {
+            els.epilepsyWarningEnabledInput.checked = app.epilepsyWarningEnabled !== false;
+          }
+          if (els.toggleEpilepsyNoticeBtn) {
+            els.toggleEpilepsyNoticeBtn.textContent =
+              app.epilepsyWarningEnabled !== false ? "Aviso: Ativo" : "Aviso: Desligado";
+          }
+          if (els.epilepsyNoticeBanner) {
+            const showBanner = app.epilepsyWarningEnabled !== false && !app.epilepsyWarningDismissed;
+            els.epilepsyNoticeBanner.classList.toggle("is-visible", showBanner);
+          }
+
+          if (els.textFontFamilySelect) els.textFontFamilySelect.value = app.fontFamily || "theme";
+          if (els.letterSpacingRange) els.letterSpacingRange.value = String(app.letterSpacing ?? 1);
+          if (els.letterSpacingValueText) els.letterSpacingValueText.textContent = String(app.letterSpacing ?? 1);
+          if (els.customTextColorEnabledInput) els.customTextColorEnabledInput.checked = Boolean(app.customColorEnabled);
+          if (els.customTextColorInput) els.customTextColorInput.value = app.customColor || "#ffffff";
+          if (els.customOutlineEnabledInput) els.customOutlineEnabledInput.checked = Boolean(app.outlineEnabled);
+          if (els.customOutlineColorInput) els.customOutlineColorInput.value = app.outlineColor || "#090314";
+          if (els.customShadowEnabledInput) els.customShadowEnabledInput.checked = Boolean(app.shadowEnabled);
+          if (els.customShadowColorInput) els.customShadowColorInput.value = app.shadowColor || "#000000";
+          if (els.customGlowEnabledInput) els.customGlowEnabledInput.checked = Boolean(app.glowEnabled);
+          if (els.customGlowColorInput) els.customGlowColorInput.value = app.glowColor || "#ff2a85";
+          if (els.customUppercaseInput) els.customUppercaseInput.checked = Boolean(app.uppercase);
+          if (els.applyEffectToLinksInput) els.applyEffectToLinksInput.checked = Boolean(app.applyEffectToLinks);
+        };
+
+        const openAppearanceModal = () => {
+          renderAppearanceControls();
+          if (els.appearanceModal) els.appearanceModal.classList.add("is-open");
+        };
+        const closeAppearanceModal = () => {
+          if (els.appearanceModal) els.appearanceModal.classList.remove("is-open");
+        };
+
+        bindElementEvent(els.openAppearanceBtn, "click", openAppearanceModal);
+        bindElementEvent(els.closeAppearanceModalBtn, "click", closeAppearanceModal);
+        bindElementEvent(els.doneAppearanceBtn, "click", closeAppearanceModal);
+
+        bindElementEvent(els.particlesEnabledInput, "change", async () => {
+          state.appearance.particlesEnabled = Boolean(els.particlesEnabledInput.checked);
+          persistState();
+          await applyAppearanceToDocument();
+          renderAppearanceControls();
+        });
+
+        bindElementEvent(els.toggleParticlesBtn, "click", async () => {
+          state.appearance.particlesEnabled = !(state.appearance.particlesEnabled !== false);
+          persistState();
+          await applyAppearanceToDocument();
+          renderAppearanceControls();
+        });
+
+        bindElementEvent(els.colorblindModeInput, "change", async () => {
+          state.appearance.colorblindMode = Boolean(els.colorblindModeInput.checked);
+          persistState();
+          await applyAppearanceToDocument();
+          renderAppearanceControls();
+        });
+
+        bindElementEvent(els.toggleColorblindBtn, "click", async () => {
+          state.appearance.colorblindMode = !Boolean(state.appearance.colorblindMode);
+          persistState();
+          await applyAppearanceToDocument();
+          renderAppearanceControls();
+        });
+
+        bindElementEvent(els.epilepsyWarningEnabledInput, "change", () => {
+          state.appearance.epilepsyWarningEnabled = Boolean(els.epilepsyWarningEnabledInput.checked);
+          state.appearance.epilepsyWarningDismissed = false;
+          persistState();
+          renderAppearanceControls();
+        });
+
+        bindElementEvent(els.toggleEpilepsyNoticeBtn, "click", () => {
+          state.appearance.epilepsyWarningEnabled = !(state.appearance.epilepsyWarningEnabled !== false);
+          state.appearance.epilepsyWarningDismissed = false;
+          persistState();
+          renderAppearanceControls();
+        });
+
+        bindElementEvent(els.pauseVisualsFromNoticeBtn, "click", async () => {
+          state.appearance.particlesEnabled = false;
+          persistState();
+          await applyAppearanceToDocument();
+          renderAppearanceControls();
+          showToast("Partículas animadas pausadas.");
+        });
+
+        bindElementEvent(els.dismissEpilepsyNoticeBtn, "click", () => {
+          state.appearance.epilepsyWarningDismissed = true;
+          persistState();
+          renderAppearanceControls();
+        });
+
+        bindElementEvent(els.textFontFamilySelect, "change", async () => {
+          state.appearance.fontFamily = els.textFontFamilySelect.value;
+          persistState();
+          await applyAppearanceToDocument();
+        });
+
+        bindElementEvent(els.letterSpacingRange, "input", async () => {
+          state.appearance.letterSpacing = Number(els.letterSpacingRange.value) || 0;
+          if (els.letterSpacingValueText) {
+            els.letterSpacingValueText.textContent = String(state.appearance.letterSpacing);
+          }
+          persistState();
+          await applyAppearanceToDocument();
+        });
+
+        [
+          [els.customTextColorEnabledInput, "customColorEnabled", "change"],
+          [els.customTextColorInput, "customColor", "input"],
+          [els.customOutlineEnabledInput, "outlineEnabled", "change"],
+          [els.customOutlineColorInput, "outlineColor", "input"],
+          [els.customShadowEnabledInput, "shadowEnabled", "change"],
+          [els.customShadowColorInput, "shadowColor", "input"],
+          [els.customGlowEnabledInput, "glowEnabled", "change"],
+          [els.customGlowColorInput, "glowColor", "input"],
+          [els.customUppercaseInput, "uppercase", "change"],
+          [els.applyEffectToLinksInput, "applyEffectToLinks", "change"],
+        ].forEach(([inputEl, prop, evtName]) => {
+          bindElementEvent(inputEl, evtName, async () => {
+            if (!inputEl) return;
+            state.appearance[prop] = inputEl.type === "checkbox" ? Boolean(inputEl.checked) : inputEl.value;
+            persistState();
+            await applyAppearanceToDocument();
+          });
+        });
+
+        bindElementEvent(els.resetAppearanceBtn, "click", async () => {
+          state.appearance = { ...DEFAULT_APPEARANCE };
+          persistState();
+          await applyAppearanceToDocument();
+          renderAppearanceControls();
+          showToast("Aparência restaurada para Retrowave.");
+        });
+
+        const savedVideoUrl = safeStorageGet(STORAGE_VIDEO_URL_KEY);
+        await applyAppearanceToDocument();
+        if (savedVideoUrl) {
+          const check = normalizeVideoUrl(savedVideoUrl);
+          if (check.ok) {
+            await startBackgroundVideo(check.url, { rawUrl: check.url });
+          }
+        }
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initApp);
+      } else {
+        initApp();
+      }
+    })();
+  </script>
+</body>
+</html>
